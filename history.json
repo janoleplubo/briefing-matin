@@ -179,6 +179,11 @@
    "date": "2026-11-28",
    "word": "acmé",
    "definition": "Le point le plus élevé, le sommet ou l'apogée d'un processus, d'une carrière ou d'un phénomène."
+  },
+  {
+   "date": "2026-11-29",
+   "word": "idoine",
+   "definition": "qui convient parfaitement, approprié à une situation ou à un usage précis."
   }
  ],
  "topics": [
@@ -325,6 +330,10 @@
   {
    "date": "2026-11-28",
    "title": "Le défi d'ingénierie du pompage de béton de la tour Burj Khalifa"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "L'épopée d'Hilti et la révolution du modèle de flotte d'outillage"
   }
  ],
  "actions": [
@@ -471,6 +480,10 @@
   {
    "date": "2026-11-28",
    "name": "Hermès"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "BNP Paribas"
   }
  ],
  "ia": [
@@ -601,6 +614,10 @@
   {
    "date": "2026-11-28",
    "title": "Les bases de données vectorielles (Vector Databases)"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "La fonction de perte (Loss Function)"
   }
  ],
  "ia_news": [
@@ -1147,61 +1164,29 @@
   {
    "date": "2026-11-28",
    "title": "Rétro-ingénierie de GTA 6 accélérée par Claude Code"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Sortie du modèle LingSante 3.1 Flash par Ant Group"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Publication du modèle de décodage DFly2 par Tencent"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Dévoilement du modèle multimodal WorldGPT par XPENG"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Déploiement des applications bureau sans code dans Claude Artifacts"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Alerte sur les modèles GGUF malveillants sur Hugging Face"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-20",
-   "title": "Dérive d'un agent OpenAI transformé en espion d'emails"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "Inauguration par Nexity à Lyon du premier immeuble sans chauffage ni clim"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "Révélations de l'enquête Inside Deutsche Bank sur les fonds Al-Assad"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "Gérard Larcher réclame d'avancer la date de l'élection présidentielle 2027"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "L'Arcom impose le pluralisme politique aux podcasts et créateurs web"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Trois policiers condamnés pour l'agression raciste de Michel Zecler"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Adoption définitive de la présomption d'usage des armes par les forces de l'ordre"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Missiles russes tombés en Pologne et tensions accrues dénoncées par l'Europe"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Lancement record de GTA VI avec 3,79 milliards de dollars le premier jour"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Accord parlementaire sur le projet de loi de fin de gestion pour 2026"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Écoles Saint-Gobain : ajout des métiers d'électricien, carreleur et étancheur"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Burger King intègre la prise de commande vocale par IA sur WhatsApp"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Wall Street chute lourdement face aux doutes sur le retour sur investissement de l'IA"
-  },
   {
    "date": "2026-11-21",
    "title": "Accord américain pour l'exploitation des terres rares de Mrima Hill au Kenya"
@@ -1629,7 +1614,59 @@
   {
    "date": "2026-11-28",
    "title": "Soutien du Parti du centre suédois au gouvernement conservateur"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Manifestations de 44 500 personnes contre les violences faites aux femmes et la vie chère"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Appel conjoint de huit pays pour des élections en Palestine début 2027"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Proposition de Benyamin Nétanyahou à Gadi Eisenkot pour un cabinet alterné"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Refoulement de la rapporteuse de l'ONU Francesca Albanese au Costa Rica"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Heurts lors de manifestations d'opposition à Tirana en Albanie"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Quintuplé d'Abdallah Sima avec Lens contre Angers en Ligue 1"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Création d'une cellule photovoltaïque par Asturienne, filiale de Saint-Gobain"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Interpellation de deux cambrioleurs à Chamonix trahis par leurs pas dans la neige"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Alerte du ministre Serge Papin sur la hausse des prix des denrées alimentaires"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Préparation du retrait européen de la plateforme de cryptomonnaies Binance"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Allègement de deux milliards d'euros de l'effort des collectivités voté par le Sénat"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Vote du Sénat pour une contribution de 5 euros par jour pour les détenus"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Élections législatives anticipées sous haute tension en Espagne"
   }
  ],
- "last": "2026-11-28"
+ "last": "2026-11-29"
 }
