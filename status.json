@@ -1,18 +1,22 @@
 {
- "date": "2026-11-29",
- "heure": "02:49",
- "modele_texte": "gemini-3.8-flash",
- "mots": 2522,
- "minutes": 13.6,
+ "date": "2026-11-30",
+ "heure": "02:50",
+ "modele_texte": "gemini-3.6-flash",
+ "mots": 2009,
+ "minutes": 10.8,
  "voix": [
-  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts"
  ],
- "erreurs": [],
- "donnees_manquantes": [],
- "musique": "Disco_con_Tutti.mp3"
+ "erreurs": [
+  "gemini-3.8-flash: The read operation timed out",
+  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are"
+ ],
+ "donnees_manquantes": [
+  "meteo"
+ ],
+ "musique": "Funky_Chunk.mp3"
 }

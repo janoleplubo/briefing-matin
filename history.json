@@ -184,6 +184,11 @@
    "date": "2026-11-29",
    "word": "idoine",
    "definition": "qui convient parfaitement, approprié à une situation ou à un usage précis."
+  },
+  {
+   "date": "2026-11-30",
+   "word": "impavide",
+   "definition": "Qui ne laisse paraître aucune crainte, imperturbable face au danger."
   }
  ],
  "topics": [
@@ -334,6 +339,10 @@
   {
    "date": "2026-11-29",
    "title": "L'épopée d'Hilti et la révolution du modèle de flotte d'outillage"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "La saga Schneider Electric : des forges au géant mondial de l'énergie"
   }
  ],
  "actions": [
@@ -484,6 +493,10 @@
   {
    "date": "2026-11-29",
    "name": "BNP Paribas"
+  },
+  {
+   "date": "2026-11-30",
+   "name": "TotalEnergies"
   }
  ],
  "ia": [
@@ -618,6 +631,10 @@
   {
    "date": "2026-11-29",
    "title": "La fonction de perte (Loss Function)"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Le Zero-Shot Learning ou l'apprentissage sans exemple"
   }
  ],
  "ia_news": [
@@ -1184,57 +1201,29 @@
   {
    "date": "2026-11-29",
    "title": "Alerte sur les modèles GGUF malveillants sur Hugging Face"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Sortie du modèle open source GigaChat 4 par Sber"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Publication de Ling 3.2 Air par Ant Group"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Déploiement du modèle DFly2 par Tencent"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Poursuite judiciaire d'OpenAI contre Apple pour vol de secrets"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Explosion des achats automatiques par agents IA lors du Black Friday"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-21",
-   "title": "Accord américain pour l'exploitation des terres rares de Mrima Hill au Kenya"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Dominique de Villepin officialise sa candidature à l'élection présidentielle 2027"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Près d'un maire sur deux refuse de parrainer un candidat pour 2027"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Création d'un square Zyed et Bouna place de la Nation votée à Paris"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Le XV de France qualifié en finale du Championnat des nations après sa victoire contre l'Argentine"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Retrait de la candidature de François Ruffin à l'élection présidentielle 2027"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Mise en retrait du préfet Hugues Moutouh visé par des soupçons de fuites vers le RN"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Mobilisation nationale du 21 novembre contre la vie chère et pour le logement"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Opérations de remorquage complexes pour le cargo échoué dans les Landes"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Hospitalisation en soins intensifs de Jair Bolsonaro au Brésil"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Chute de 2 pour cent du CAC 40 à 7928 points"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Décrochage de 4 pour cent du S&P 500 à Wall Street"
-  },
   {
    "date": "2026-11-22",
    "title": "Progression du Bitcoin à 55 mille euros"
@@ -1666,7 +1655,55 @@
   {
    "date": "2026-11-29",
    "title": "Élections législatives anticipées sous haute tension en Espagne"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Législatives en Espagne : la droite et l'extrême droite frôlent la majorité absolue"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Victoire historique du XV de France face à l'Afrique du Sud"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Délibéré de la cour d'appel pour Nicolas Sarkozy dans l'affaire libyenne"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Arrestation de 14 sportifs français au Chili sur un site archéologique"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Ligue 1 : l'OM s'impose à Auxerre et monte sur le podium"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "S&P 500, Nasdaq et Nikkei en hausse de 2 pour cent"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Cible d'achat atteinte pour l'action Hermès à 1280 euros"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Offre iPhone 15 reconditionné repérée sous les 390 euros chez Cdiscount"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Saint-Gobain : ouverture d'une agence Cedeo au Chesnay et partenariat Isover-SKF"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Échec des négociations de l'OPEP+ sur les quotas pétroliers à Vienne"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Adoption de la partie recettes du budget 2027 par le Sénat"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Action TotalEnergies : renforcement dans le gaz naturel américain"
   }
  ],
- "last": "2026-11-29"
+ "last": "2026-11-30"
 }
