@@ -194,6 +194,11 @@
    "date": "2026-12-01",
    "word": "tergiversation",
    "definition": "Action d'hésiter, d'employer des détours ou des délais pour retarder une prise de décision."
+  },
+  {
+   "date": "2026-12-02",
+   "word": "vicissitude",
+   "definition": "Suite de changements ou d'événements alternant moments heureux et malheureux."
   }
  ],
  "topics": [
@@ -352,6 +357,10 @@
   {
    "date": "2026-12-01",
    "title": "La fable Le Chêne et le Roseau de Jean de La Fontaine"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "La saga Michelin et l'invention du pneu démontable"
   }
  ],
  "actions": [
@@ -510,6 +519,10 @@
   {
    "date": "2026-12-01",
    "name": "Vinci"
+  },
+  {
+   "date": "2026-12-02",
+   "name": "LVMH"
   }
  ],
  "ia": [
@@ -652,6 +665,10 @@
   {
    "date": "2026-12-01",
    "title": "Le Context Caching ou mise en cache de contexte"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "L'apprentissage auto-supervisé"
   }
  ],
  "ia_news": [
@@ -1258,57 +1275,29 @@
   {
    "date": "2026-12-01",
    "title": "Rachat de Cursor par SpaceX rebaptisé Grok Build"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Sortie de Mistral Multimodal Embed (Clipstral)"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Lancement du modèle Ergo par Amazon"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Publication de CellGemma par Google DeepMind"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Rebranding de Cursor en Grok Build par SpaceX"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Intégration de Gemini dans Android Auto"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-23",
-   "title": "Macron envisage de convoquer le Congrès à Versailles pour une règle d'or"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Manifestations massives à Istanbul pour la liberté de la presse"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Présentation de l'action du jour STMicroelectronics"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Réintégration de Jensen Huang à la tête de Nvidia"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Décollecte record de 10 milliards d'euros sur le Livret A"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Retard d'automatisation sur la ligne 18 du Grand Paris Express"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Opération de déséchouage du cargo dans les Landes"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Déraillement d'un TER en Normandie et 4 interpellations"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Disparition du chef Michel Dumas à 72 ans"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Asturienne renforce son offre solaire pour la toiture"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "La Banque de France peine à renouveler les billets de 5 euros"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Inauguration par Nexity du 1er immeuble sans chauffage ni clim à Lyon"
-  },
   {
    "date": "2026-11-24",
    "title": "Hausse de 5 pour cent des ventes de voitures neuves dans l'UE"
@@ -1740,7 +1729,55 @@
   {
    "date": "2026-12-01",
    "title": "Nouveaux contrats au Canada et montée au capital de LISEA pour Vinci"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Reprise des fouilles dans l'affaire Marion Wagon près d'Agen"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Nicolas Sarkozy et ses proches condamnés à verser 5 millions d'euros à la Libye"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Condamnation de Robert Ménard à un an d'inéligibilité"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Décès de l'acteur britannique Michael Caine à 93 ans"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Titre mondial et record du monde pour Léon Marchand sur 200m 4 nages"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Alstom réorganise sa production face aux retards de livraison"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Saint-Gobain acquiert le fabricant tchèque Stachema"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Google réserve un vol Blue Origin pour un centre de données spatial"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Menaces de nouvelles restrictions américaines contre ASML"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Projet européen de quotas de composants locaux dans l'automobile"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Sébastien Lecornu n'exclut pas le 49.3 pour le budget 2027"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Adoption de l'élargissement de l'indemnisation des victimes des essais nucléaires en Polynésie"
   }
  ],
- "last": "2026-12-01"
+ "last": "2026-12-02"
 }
