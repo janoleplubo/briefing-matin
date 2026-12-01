@@ -189,6 +189,11 @@
    "date": "2026-11-30",
    "word": "impavide",
    "definition": "Qui ne laisse paraître aucune crainte, imperturbable face au danger."
+  },
+  {
+   "date": "2026-12-01",
+   "word": "tergiversation",
+   "definition": "Action d'hésiter, d'employer des détours ou des délais pour retarder une prise de décision."
   }
  ],
  "topics": [
@@ -343,6 +348,10 @@
   {
    "date": "2026-11-30",
    "title": "La saga Schneider Electric : des forges au géant mondial de l'énergie"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "La fable Le Chêne et le Roseau de Jean de La Fontaine"
   }
  ],
  "actions": [
@@ -497,6 +506,10 @@
   {
    "date": "2026-11-30",
    "name": "TotalEnergies"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Vinci"
   }
  ],
  "ia": [
@@ -635,6 +648,10 @@
   {
    "date": "2026-11-30",
    "title": "Le Zero-Shot Learning ou l'apprentissage sans exemple"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Le Context Caching ou mise en cache de contexte"
   }
  ],
  "ia_news": [
@@ -1221,89 +1238,29 @@
   {
    "date": "2026-11-30",
    "title": "Explosion des achats automatiques par agents IA lors du Black Friday"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Report de 6 semaines du prochain modèle d'Anthropic"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Sortie du modèle ouvert Clipstral par Mistral"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "DeepSeek franchit 100 mille milliards de tokens en une semaine"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Paiement autonome par carte bancaire sur AWS Marketplace par des agents IA"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Rachat de Cursor par SpaceX rebaptisé Grok Build"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-22",
-   "title": "Progression du Bitcoin à 55 mille euros"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Hermès cote 1230 euros, sous l'objectif d'achat de 1280 euros"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Saint-Gobain recule à 71 euros sur fond de débats écologistes sur sa forêt domaniale"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Procès en Écosse d'un touriste français ayant attaqué la vitrine de la Pierre du Destin"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Wall Street plombé par les doutes sur la rentabilité des investissements dans l'IA"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Rejet par la France du projet de compromis budgétaire européen d'Antonio Costa"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Escalade militaire au Moyen-Orient entre l'Iran, Bahreïn et les États-Unis"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Négociations de coalition menées par Gadi Eisenkot en Israël"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Présentation du profil boursier et industriel d'Airbus"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Échec de la COP31 à Antalya sans accord final sur le climat"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Tensions militaires entre la Finlande, l'Otan et la Russie"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Attaques de drones contre des navires au large de Benghazi"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Ouverture du sommet Choose France dédié aux entreprises tricolores"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Plan blanc déclenché au CHU de Guadeloupe après une cyberattaque"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Victoire de Carlos Alcaraz et du duo Olivetti-Arribagé au Masters de Turin"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Victoire de Le Mans face à Marseille en Ligue 1"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Saint-Gobain : focus sur la décarbonation des procédés industriels"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "L'adaptation biologique unique du poisson dipneuste africain"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Relance du linge de maison fabriqué en France par Vanderschooten"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Hausse des coûts d'indemnisation des accidents de la route en France"
-  },
   {
    "date": "2026-11-23",
    "title": "Macron envisage de convoquer le Congrès à Versailles pour une règle d'or"
@@ -1703,7 +1660,87 @@
   {
    "date": "2026-11-30",
    "title": "Action TotalEnergies : renforcement dans le gaz naturel américain"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Météo avec bruine légère sur Paris pour le trajet à vélo"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Vélib disponibles à la station Fédération Suffren"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Mobilisation sociale du 1er décembre sans impact RATP et SNCF"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Condamnation d'Emilie König à 16 ans de réclusion"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Procès de la rue de Trévise : amendes requises contre la Ville et le syndic"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Fermeture de la frontière de l'Estonie avec la Russie pour 6 mois"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Plan de force multinationale et gouvernement provisoire à Gaza"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Fête de la Saint Éloi"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Stabilité des indices boursiers et du Bitcoin"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Cours d'Hermès à 1280 euros et cible atteinte"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Saint-Gobain investit 250 millions de dollars dans le verre aux USA"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Lancement de la plaque Gyproc Regips A 50 par Saint-Gobain"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Nivea s'excuse pour l'efficacité extrême de son sérum anti-rides"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Robots d'isolation thermique de chantier par Builder Assist"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Rapport Siemens remis à la Commission européenne sur l'IA industrielle"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Alerte de l'Arcep sur la fin des réseaux 2G et 3G"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Condamnation de Nicolas Sarkozy en appel et pourvoi en cassation"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Accord de coalition entre LFI et Les Écologistes pour 2027"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Démission de Pedro Sanchez de la vie politique espagnole"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Nouveaux contrats au Canada et montée au capital de LISEA pour Vinci"
   }
  ],
- "last": "2026-11-30"
+ "last": "2026-12-01"
 }
