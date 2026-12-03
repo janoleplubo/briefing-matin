@@ -199,6 +199,11 @@
    "date": "2026-12-02",
    "word": "vicissitude",
    "definition": "Suite de changements ou d'événements alternant moments heureux et malheureux."
+  },
+  {
+   "date": "2026-12-03",
+   "word": "sibyllin",
+   "definition": "Énigmatique, obscur ou mystérieux, dont le sens est difficile à comprendre."
   }
  ],
  "topics": [
@@ -361,6 +366,10 @@
   {
    "date": "2026-12-02",
    "title": "La saga Michelin et l'invention du pneu démontable"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "La récupération de chaleur sur eaux usées en bâtiment durable"
   }
  ],
  "actions": [
@@ -523,6 +532,10 @@
   {
    "date": "2026-12-02",
    "name": "LVMH"
+  },
+  {
+   "date": "2026-12-03",
+   "name": "EssilorLuxottica"
   }
  ],
  "ia": [
@@ -669,6 +682,10 @@
   {
    "date": "2026-12-02",
    "title": "L'apprentissage auto-supervisé"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "L'alignement de l'intelligence artificielle (AI Alignment)"
   }
  ],
  "ia_news": [
@@ -1295,73 +1312,25 @@
   {
    "date": "2026-12-02",
    "title": "Intégration de Gemini dans Android Auto"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Lancement des modèles vocaux temps réel Gemini 4 Live par Google"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Publication du modèle de dessin vectoriel Unlimited SVG par Baidu"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Déploiement des agents proactifs Dots dans ChatGPT Plus en Europe"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Émergence de Truss, langage de programmation conçu pour les agents IA"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-24",
-   "title": "Hausse de 5 pour cent des ventes de voitures neuves dans l'UE"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Création de stocks stratégiques de terres rares pilotée par la Caisse des dépôts"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Ouverture du Congrès des maires de France sur fond de présidentielle 2027"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Lettre de Sébastien Lecornu aux parlementaires sur le budget"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Avions russes dans la zone de défense sud-coréenne"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Donald Trump réclame la peine de mort fédérale pour les tueurs d'enfants"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Renvoi de Nicolas Sarkozy en correctionnelle dans l'affaire Takieddine"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Procès aux assises pour le policier auteur du tir sur Nahel"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Négociations de BYD pour le rachat de l'usine d'Hambach"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Saisie de 3,3 tonnes de méthamphétamine par la Marine"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Hack du registre officiel russe révélant 500 000 morts"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Crash d'un hélicoptère militaire en Turquie"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Progression de Saint-Gobain à 73 euros"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Étude médicale sur les risques cérébraux des montagnes russes"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Tentative d'adaptation de GTA VI sur PC par des hackeurs IA"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Condamnation de Huawei aux États-Unis pour vol de secrets"
-  },
   {
    "date": "2026-11-25",
    "title": "Rachat de la biotech Insmed par Sanofi pour 38 milliards d'euros"
@@ -1777,7 +1746,71 @@
   {
    "date": "2026-12-02",
    "title": "Adoption de l'élargissement de l'indemnisation des victimes des essais nucléaires en Polynésie"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Frappes russes meurtrières faisant 24 morts en Ukraine dont dix à Kiev"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Audition sous serment de Jensen Huang au Congrès sur les puces Nvidia en Chine"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Lancement de l'alliance européenne de l'IA industrielle réunissant huit géants"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Placement en rétention en France de l'ex-général syrien Bassam al-Hassan"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Feu vert de l'Assemblée nationale aux tests chromosomiques embryonnaires en PMA"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Cible d'achat atteinte pour l'action Hermès cotant à 1280 euros"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Saint-Gobain stable à 74 euros et axé sur la chimie et la décarbonation"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Aveux d'impuissance du hacker George Hotz face au code produit par l'IA"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Intervention du FBI après la fausse alerte à la bombe d'un utilisateur de Claude"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Hausse de 23,5 pour cent de la durée des arrêts maladie en France selon l'OCDE"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Revalorisation moyenne modérée de 1,92 pour cent lors des NAO 2027"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Projet de remaniement du gouvernement français envisagé en janvier par Lecornu"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "David Lisnard monte dans les sondages présidentiels et saisit l'Arcom"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Aide militaire américaine autorisée par Donald Trump pour la Syrie"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Pedro Sanchez visé par une enquête de la garde civile espagnole"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "EssilorLuxottica en pourparlers avec Armani et rachat de Mazzucchelli"
   }
  ],
- "last": "2026-12-02"
+ "last": "2026-12-03"
 }
