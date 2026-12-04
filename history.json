@@ -204,6 +204,11 @@
    "date": "2026-12-03",
    "word": "sibyllin",
    "definition": "Énigmatique, obscur ou mystérieux, dont le sens est difficile à comprendre."
+  },
+  {
+   "date": "2026-12-04",
+   "word": "prodrome",
+   "definition": "Signe avant-coureur ou manifestation précurseure qui annonce l'arrivée d'un événement, d'une crise ou d'une maladie."
   }
  ],
  "topics": [
@@ -370,6 +375,10 @@
   {
    "date": "2026-12-03",
    "title": "La récupération de chaleur sur eaux usées en bâtiment durable"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "La Villa Savoye et les cinq points de l'architecture moderne"
   }
  ],
  "actions": [
@@ -536,6 +545,10 @@
   {
    "date": "2026-12-03",
    "name": "EssilorLuxottica"
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Safran"
   }
  ],
  "ia": [
@@ -686,6 +699,10 @@
   {
    "date": "2026-12-03",
    "title": "L'alignement de l'intelligence artificielle (AI Alignment)"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Les garde-fous (guardrails) en intelligence artificielle"
   }
  ],
  "ia_news": [
@@ -1328,65 +1345,25 @@
   {
    "date": "2026-12-03",
    "title": "Émergence de Truss, langage de programmation conçu pour les agents IA"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Lancement du modèle Crashtral par Mistral AI"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Sortie du modèle CellGemma par Google DeepMind"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Annonce d'ERNIE Unlimited SVG par Baidu"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Arrivée de Gemini 4 Live sur Android Auto"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-25",
-   "title": "Rachat de la biotech Insmed par Sanofi pour 38 milliards d'euros"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Vote au Sénat de l'abaissement du plafond fiscal des retraités"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Tensions politiques pour la primaire à droite entre Attal et Philippe"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Rapprochement diplomatique entre la Hongrie et l'Ukraine"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Mobilisation de l'enseignement supérieur"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "David Lisnard réélu à la tête de l'AMF"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Victoire du Losc face au Bayern Munich"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Mise en garde de l'Agence du médicament sur l'IA"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Décès d'un adolescent à Mayotte"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Bilan de la guerre en Ukraine"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Décès du musicien Andy Taylor"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Nouveaux droits de douane américains"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Hausse de Saint-Gobain et focus sur les écoles de la construction"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Surveillance par IA dans la restauration rapide"
-  },
   {
    "date": "2026-11-26",
    "title": "Étude du MIT sur l'IA et le climat"
@@ -1810,7 +1787,63 @@
   {
    "date": "2026-12-03",
    "title": "EssilorLuxottica en pourparlers avec Armani et rachat de Mazzucchelli"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Annonce de 3 projets de réacteurs nucléaires SMR par Emmanuel Macron"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Envoi de nouveaux missiles allemands de défense aérienne à l'Ukraine"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Adoption unanime de la loi d'indemnisation des dégâts de sécheresse"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Hausse de 12 millions d'euros par an des crédits des Monuments nationaux"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Bilan climatique 2026 de Météo-France avec une moyenne de 15 degrés"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Saint-Gobain investit 1 milliard d'euros en Inde sur cinq ans"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Lancement de Terlian Mur Préfa Bois par Point.P"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Spotify lance la fonction Audio Twin dans son Wrapped 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Air France-KLM devient Aravel Group"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Appel à projets de l'AQC pour lever les freins au réemploi des matériaux"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Coût économique de l'été 2026 évalué à 112 milliards d'euros en Europe"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Ouverture de deux enquêtes visant Sébastien Chenu (RN)"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Garde à vue de Frédéric Chatillon et Axel Loustau pour frais de campagne RN"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Moscou convoque les ambassadeurs français et britannique suite à un faux document"
   }
  ],
- "last": "2026-12-03"
+ "last": "2026-12-04"
 }

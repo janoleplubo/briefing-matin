@@ -1,18 +1,20 @@
 {
- "date": "2026-12-03",
- "heure": "02:48",
- "modele_texte": "gemini-3.8-flash",
- "mots": 2399,
- "minutes": 12.9,
+ "date": "2026-12-04",
+ "heure": "02:49",
+ "modele_texte": "gemini-3.6-flash",
+ "mots": 2126,
+ "minutes": 11.3,
  "voix": [
-  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts"
  ],
- "erreurs": [],
+ "erreurs": [
+  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
+  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are"
+ ],
  "donnees_manquantes": [],
- "musique": "Bass_Vibes.mp3"
+ "musique": "Groove_Grove.mp3"
 }
