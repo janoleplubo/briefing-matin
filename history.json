@@ -209,6 +209,11 @@
    "date": "2026-12-04",
    "word": "prodrome",
    "definition": "Signe avant-coureur ou manifestation précurseure qui annonce l'arrivée d'un événement, d'une crise ou d'une maladie."
+  },
+  {
+   "date": "2026-12-05",
+   "word": "aporie",
+   "definition": "Difficulté logique d'apparence insurmontable dans un raisonnement, impasse intellectuelle ou contradiction insoluble."
   }
  ],
  "topics": [
@@ -379,6 +384,10 @@
   {
    "date": "2026-12-04",
    "title": "La Villa Savoye et les cinq points de l'architecture moderne"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Système 1 / Système 2 de Daniel Kahneman"
   }
  ],
  "actions": [
@@ -549,6 +558,10 @@
   {
    "date": "2026-12-04",
    "name": "Safran"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "Legrand"
   }
  ],
  "ia": [
@@ -703,6 +716,10 @@
   {
    "date": "2026-12-04",
    "title": "Les garde-fous (guardrails) en intelligence artificielle"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Le chaînage de prompts (Prompt Chaining)"
   }
  ],
  "ia_news": [
@@ -1361,57 +1378,25 @@
   {
    "date": "2026-12-04",
    "title": "Arrivée de Gemini 4 Live sur Android Auto"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Sortie du modèle ouvert ultra-économique Qwen4-35B-A3B par Alibaba"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Lancement du modèle d'édition d'images rapide FLUX 3.1 par Black Forest Labs"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Déploiement de Claude Personal Finance en version bêta par Anthropic"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Révélations sur un retard de 20% des revenus d'OpenAI et décrochage du Nasdaq"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-26",
-   "title": "Étude du MIT sur l'IA et le climat"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Validation de l'effort des entreprises au Sénat"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Amende européenne contre des fabricants de parfum"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Remplacement du préfet Hugues Moutouh"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Déclarations de Teddy Riner sur l'Ukraine"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Recadrage d'Emmanuel Macron envers Marine Le Pen depuis Bruxelles"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Annonce de la dernière campagne présidentielle d'Éric Zemmour"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Révélations de Mediapart et Le Monde sur des messages antisémites attribués à Jordan Bardella"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Enquête de Complément d'enquête sur les failles d'Interpol"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Procès d'Émilie König aux assises spéciales de Paris"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Découverte d'une gare de marchandises de 91 millions d'euros inutilisée à Paris"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Affrontements entre supporters en marge du match OM - Levski Sofia"
-  },
   {
    "date": "2026-11-27",
    "title": "Rachat potentiel du diamantaire De Beers par un consortium d'États producteurs"
@@ -1843,7 +1828,55 @@
   {
    "date": "2026-12-04",
    "title": "Moscou convoque les ambassadeurs français et britannique suite à un faux document"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Élection unanime de Christine Lagarde à la présidence du Forum de Davos"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Condamnation de John Bolton à six mois de prison pour rétention de secrets d'État"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Mise en examen et contrôle judiciaire de Frédéric Chatillon et Axel Loustau"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Hommage national aux Invalides aux victimes de l'attentat de Trappes"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Suppression par Meta de 1,8 million de comptes de sextorsion au Nigeria et en Côte d'Ivoire"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Saint-Gobain ouvre une ligne de laine de roche de 120 000 tonnes en Tchéquie"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Largage de tracts antigouvernementaux depuis un avion canadien sur La Havane"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Réouverture officielle du magasin BHV Marais après sa fermeture administrative"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Chute paradoxale du chômage américain à 4% par contraction de la population active"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Report à octobre 2027 des négociations de l'OMI sur la décarbonation maritime"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Débat présidentiel 2027 au Grand Palais sur l'intelligence artificielle"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Frictions entre les préfets et LFI après des propos du député Thomas Portes"
   }
  ],
- "last": "2026-12-04"
+ "last": "2026-12-05"
 }
