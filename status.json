@@ -1,9 +1,9 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "heure": "02:48",
  "modele_texte": "gemini-3.8-flash",
- "mots": 2762,
- "minutes": 14.5,
+ "mots": 2935,
+ "minutes": 15.7,
  "voix": [
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -15,7 +15,7 @@
  ],
  "erreurs": [],
  "donnees_manquantes": [
-  "batiment"
+  "ia_en"
  ],
  "musique": "Dirt_Rhodes.mp3"
 }

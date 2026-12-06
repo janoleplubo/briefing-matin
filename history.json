@@ -214,6 +214,11 @@
    "date": "2026-12-05",
    "word": "aporie",
    "definition": "Difficulté logique d'apparence insurmontable dans un raisonnement, impasse intellectuelle ou contradiction insoluble."
+  },
+  {
+   "date": "2026-12-06",
+   "word": "éristique",
+   "definition": "Relatif à la controverse ou à l'art de disputer pour l'emporter sur l'adversaire, indépendamment de la vérité."
   }
  ],
  "topics": [
@@ -388,6 +393,10 @@
   {
    "date": "2026-12-05",
    "title": "Système 1 / Système 2 de Daniel Kahneman"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Poésie : Heureux qui, comme Ulysse de Joachim Du Bellay"
   }
  ],
  "actions": [
@@ -562,6 +571,10 @@
   {
    "date": "2026-12-05",
    "name": "Legrand"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Société Générale"
   }
  ],
  "ia": [
@@ -720,6 +733,10 @@
   {
    "date": "2026-12-05",
    "title": "Le chaînage de prompts (Prompt Chaining)"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Le KV Cache dans les modèles de langage"
   }
  ],
  "ia_news": [
@@ -1394,65 +1411,25 @@
   {
    "date": "2026-12-05",
    "title": "Révélations sur un retard de 20% des revenus d'OpenAI et décrochage du Nasdaq"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Sortie du modèle multimodal économique Minimax M4 en Chine"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Lancement du modèle textuel ouvert FLUNG 8B par Black Forest Labs"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Déploiement des Gemini Skills pour les tâches récurrentes"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Alerte conjointe d'OpenAI et Anthropic sur des faiblesses du chiffrement internet"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-27",
-   "title": "Rachat potentiel du diamantaire De Beers par un consortium d'États producteurs"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Nomination de Pablo Hernandez de Cos à la présidence de la BCE"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Manifestations de syndicats de police pour la revalorisation de la prime de risque"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Tensions diplomatiques entre la France et l'Algérie autour d'un agent consulaire"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Déclaration de l'Ukraine réfutant toute velléité d'extension de la guerre en Libye"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Rapprochement officiel entre le maréchal Haftar et Recep Tayyip Erdogan"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Analyse de la valeur des solutions multiproduits chez Saint-Gobain par DZ Bank"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Déploiement de la robotique d'isolation de chantier par la jeune pousse Builder Assist"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Entrée officielle de la France en récession selon l'Insee"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Standard et Poor's menace de dégrader la note de la France"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Hommage national le 4 décembre aux Invalides pour les victimes de Trappes"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Critique de Zelensky sur les négociations américaines avec la Russie"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Réouverture du BHV Marais validée par la commission de sécurité"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Victoire de Brest sur le Paris FC et mise à pied de Franck Haise à Rennes"
-  },
   {
    "date": "2026-11-28",
    "title": "Stabilité de Saint-Gobain et enjeux de la chimie du plâtre bas carbone"
@@ -1876,7 +1853,63 @@
   {
    "date": "2026-12-05",
    "title": "Frictions entre les préfets et LFI après des propos du député Thomas Portes"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Léon Marchand sacré champion du monde du 400m 4 nages avec record mondial"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Isack Hadjar signe sa première pole position en Formule 1 à Abu Dhabi"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Exécution militaire de Nidal Hasan par peloton au Texas"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Frappes russes meurtrières faisant au moins huit morts en Ukraine"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Paris veut renommer l'avenue Lamoricière en hommage à Malik Oussekine"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Grève des marins remorqueurs reconduite dans les ports français"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Saint-Gobain mise sur l'économie circulaire et le recyclage des vitrages"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Intermarché relance son loup publicitaire avec un louveteau pour Noël"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "La vogue insolite du tourisme du beurre gourmet français chez les étrangers"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Patrick Artus met en garde contre une double crise financière dans l'OCDE"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Retournement du marché de l'emploi dans les métiers de la RSE"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Marine Le Pen annonce sa quatrième et dernière candidature présidentielle"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Jean-Luc Mélenchon au Havre appelle à élargir la base électorale de LFI"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Yaël Braun-Pivet propose la suppression du 49.3 et la proportionnelle intégrale"
   }
  ],
- "last": "2026-12-05"
+ "last": "2026-12-06"
 }
