@@ -219,6 +219,11 @@
    "date": "2026-12-06",
    "word": "éristique",
    "definition": "Relatif à la controverse ou à l'art de disputer pour l'emporter sur l'adversaire, indépendamment de la vérité."
+  },
+  {
+   "date": "2026-12-07",
+   "word": "marcescent",
+   "definition": "Qui se dessèche sur la plante sans s'en détacher avant le printemps suivant ; par extension, qui persiste malgré son obsolescence."
   }
  ],
  "topics": [
@@ -397,6 +402,10 @@
   {
    "date": "2026-12-06",
    "title": "Poésie : Heureux qui, comme Ulysse de Joachim Du Bellay"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "La préfabrication hors-site bas carbone à ossature bois"
   }
  ],
  "actions": [
@@ -575,6 +584,10 @@
   {
    "date": "2026-12-06",
    "name": "Société Générale"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Stellantis"
   }
  ],
  "ia": [
@@ -737,6 +750,10 @@
   {
    "date": "2026-12-06",
    "title": "Le KV Cache dans les modèles de langage"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Le reward hacking en apprentissage par renforcement"
   }
  ],
  "ia_news": [
@@ -1427,61 +1444,25 @@
   {
    "date": "2026-12-06",
    "title": "Alerte conjointe d'OpenAI et Anthropic sur des faiblesses du chiffrement internet"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Publication du modèle de conversion vectorielle Unlimited SVG par Baidu"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Lancement du modèle Ergo d'un billion de paramètres par Amazon sur Trainium"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Déploiement de l'environnement de mémoire autonome Freehand par Microsoft"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Découverte de l'alignement géométrique des mémoires d'IA par Stanford"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-28",
-   "title": "Stabilité de Saint-Gobain et enjeux de la chimie du plâtre bas carbone"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Mariage extravagant avec 400 000 invités en Inde"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Rachat de l'usine d'Hambach par le chinois BYD"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Action en justice des distributeurs indépendants de SFR"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Annonce de Marine Le Pen sur le gel des discussions institutionnelles en outre-mer"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Perquisitions de l'IGPN visant le responsable du programme du RN"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Soutien du Parti du centre suédois au gouvernement conservateur"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Manifestations de 44 500 personnes contre les violences faites aux femmes et la vie chère"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Appel conjoint de huit pays pour des élections en Palestine début 2027"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Proposition de Benyamin Nétanyahou à Gadi Eisenkot pour un cabinet alterné"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Refoulement de la rapporteuse de l'ONU Francesca Albanese au Costa Rica"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Heurts lors de manifestations d'opposition à Tirana en Albanie"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Quintuplé d'Abdallah Sima avec Lens contre Angers en Ligue 1"
-  },
   {
    "date": "2026-11-29",
    "title": "Création d'une cellule photovoltaïque par Asturienne, filiale de Saint-Gobain"
@@ -1909,7 +1890,59 @@
   {
    "date": "2026-12-06",
    "title": "Yaël Braun-Pivet propose la suppression du 49.3 et la proportionnelle intégrale"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Gadi Eisenkot annonce la formation d'un gouvernement de coalition en Israël"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Crash d'un F-16 américain près de l'Iran abattu par un tir ami"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Attaque de drone houthie contre la tour Al-Faisaliah à Riyad"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Présentation du plan gouvernemental Vivre à +4°C doté de 50 milliards d'euros"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Victoire de Max Verstappen au dernier Grand Prix de Formule 1 d'Abu Dhabi"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Saint-Gobain finalise la vente de sa distribution en Scandinavie"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Soupçons de mensonge sur le livre de marathon en Corée du Nord d'Anne-Isabelle Tollet"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Le foie gras profite de l'accord sanitaire post-Brexit au Royaume-Uni"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Intensification de l'espionnage technologique chinois sur les puces Nvidia"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Premier grand meeting de campagne présidentielle de Raphaël Glucksmann à La Villette"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Déplacement de Marine Le Pen à Rome auprès de Giorgia Meloni"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Effondrement boursier de l'action Stellantis à 3,18 euros"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Montée en puissance de la préfabrication hors-site bois et paille dans le BTP"
   }
  ],
- "last": "2026-12-06"
+ "last": "2026-12-07"
 }
