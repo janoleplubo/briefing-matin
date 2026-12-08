@@ -224,6 +224,11 @@
    "date": "2026-12-07",
    "word": "marcescent",
    "definition": "Qui se dessèche sur la plante sans s'en détacher avant le printemps suivant ; par extension, qui persiste malgré son obsolescence."
+  },
+  {
+   "date": "2026-12-08",
+   "word": "déréliction",
+   "definition": "État d'abandon complet, de solitude morale et d'absence totale de secours."
   }
  ],
  "topics": [
@@ -406,6 +411,10 @@
   {
    "date": "2026-12-07",
    "title": "La préfabrication hors-site bas carbone à ossature bois"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "La tragédie des biens communs de Garrett Hardin"
   }
  ],
  "actions": [
@@ -588,6 +597,10 @@
   {
    "date": "2026-12-07",
    "name": "Stellantis"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Pernod Ricard"
   }
  ],
  "ia": [
@@ -754,6 +767,10 @@
   {
    "date": "2026-12-07",
    "title": "Le reward hacking en apprentissage par renforcement"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "L'injection de prompt (Prompt Injection)"
   }
  ],
  "ia_news": [
@@ -1460,61 +1477,21 @@
   {
    "date": "2026-12-07",
    "title": "Découverte de l'alignement géométrique des mémoires d'IA par Stanford"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Sortie de la famille de transcription ouverte Transcribe 2 par Cohere"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Déploiement de l'agent autonome Muse par Meta dans l'Union européenne"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Enquête et restrictions de la NSA sur les avancées de l'ia en cryptographie"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-29",
-   "title": "Création d'une cellule photovoltaïque par Asturienne, filiale de Saint-Gobain"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Interpellation de deux cambrioleurs à Chamonix trahis par leurs pas dans la neige"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Alerte du ministre Serge Papin sur la hausse des prix des denrées alimentaires"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Préparation du retrait européen de la plateforme de cryptomonnaies Binance"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Allègement de deux milliards d'euros de l'effort des collectivités voté par le Sénat"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Vote du Sénat pour une contribution de 5 euros par jour pour les détenus"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Élections législatives anticipées sous haute tension en Espagne"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Législatives en Espagne : la droite et l'extrême droite frôlent la majorité absolue"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Victoire historique du XV de France face à l'Afrique du Sud"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Délibéré de la cour d'appel pour Nicolas Sarkozy dans l'affaire libyenne"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Arrestation de 14 sportifs français au Chili sur un site archéologique"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Ligue 1 : l'OM s'impose à Auxerre et monte sur le podium"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "S&P 500, Nasdaq et Nikkei en hausse de 2 pour cent"
-  },
   {
    "date": "2026-11-30",
    "title": "Cible d'achat atteinte pour l'action Hermès à 1280 euros"
@@ -1942,7 +1919,59 @@
   {
    "date": "2026-12-07",
    "title": "Montée en puissance de la préfabrication hors-site bois et paille dans le BTP"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Réouverture de l'enquête préliminaire sur la mort de Morgane après son appel au Samu"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Annonce de 60 000 places dans le supérieur et 100 000 bourses par Sébastien Lecornu"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Publication des premières images d'astronomie du télescope Roman par la Nasa"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Mort en détention du tueur en série Francis Heaulme à l'âge de 67 ans"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Inondations destructrices et glissements de terrain provoqués par El Niño en Équateur"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Qualification des Bleues du handball pour le tour principal de l'Euro 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Saint-Gobain finalise l'acquisition de l'américain D.S. Brown pour les infrastructures"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Vincent Bolloré giflé à son arrivée au tribunal de Paris"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Épisode insolite de neige industrielle polluée dans l'Est de la France"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Panneaux isolants en carton alvéolaire recyclé pour le bâtiment durable"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Refonte des règles de concurrence européenne pour créer des champions industriels"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Accord social chez Mercedes-Benz prévoyant 2,5 heures de travail non rémunérées en plus"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Menace de recours au 49.3 par Sébastien Lecornu sur le budget de la Sécurité sociale"
   }
  ],
- "last": "2026-12-07"
+ "last": "2026-12-08"
 }

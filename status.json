@@ -1,10 +1,11 @@
 {
- "date": "2026-12-07",
- "heure": "02:51",
+ "date": "2026-12-08",
+ "heure": "02:48",
  "modele_texte": "gemini-3.8-flash",
- "mots": 2548,
- "minutes": 13.8,
+ "mots": 2762,
+ "minutes": 15.0,
  "voix": [
+  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -12,11 +13,7 @@
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts"
  ],
- "erreurs": [
-  "gemini-3.8-flash: The read operation timed out"
- ],
- "donnees_manquantes": [
-  "ia_en"
- ],
- "musique": "Electro_Cabello.mp3"
+ "erreurs": [],
+ "donnees_manquantes": [],
+ "musique": "Funky_Chunk.mp3"
 }
