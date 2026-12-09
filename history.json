@@ -229,6 +229,11 @@
    "date": "2026-12-08",
    "word": "déréliction",
    "definition": "État d'abandon complet, de solitude morale et d'absence totale de secours."
+  },
+  {
+   "date": "2026-12-09",
+   "word": "prolégomènes",
+   "definition": "Notions préliminaires et introduction explicative indispensables au début d'une étude ou d'un projet."
   }
  ],
  "topics": [
@@ -415,6 +420,10 @@
   {
    "date": "2026-12-08",
    "title": "La tragédie des biens communs de Garrett Hardin"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "La méthode Lean Startup d'Eric Ries"
   }
  ],
  "actions": [
@@ -601,6 +610,10 @@
   {
    "date": "2026-12-08",
    "name": "Pernod Ricard"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Crédit Agricole"
   }
  ],
  "ia": [
@@ -771,6 +784,10 @@
   {
    "date": "2026-12-08",
    "title": "L'injection de prompt (Prompt Injection)"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Les données synthétiques en IA"
   }
  ],
  "ia_news": [
@@ -1489,65 +1506,25 @@
   {
    "date": "2026-12-08",
    "title": "Enquête et restrictions de la NSA sur les avancées de l'ia en cryptographie"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Sortie de Meta Muse Ember 1.1"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Dévoilement de Google Nano Banana 3"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Adresses e-mail Dotmail pour ChatGPT Dots"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Interdiction de la cryptanalyse par Anthropic sur Claude"
   }
  ],
  "actus": [
-  {
-   "date": "2026-11-30",
-   "title": "Cible d'achat atteinte pour l'action Hermès à 1280 euros"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Offre iPhone 15 reconditionné repérée sous les 390 euros chez Cdiscount"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Saint-Gobain : ouverture d'une agence Cedeo au Chesnay et partenariat Isover-SKF"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Échec des négociations de l'OPEP+ sur les quotas pétroliers à Vienne"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Adoption de la partie recettes du budget 2027 par le Sénat"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Action TotalEnergies : renforcement dans le gaz naturel américain"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Météo avec bruine légère sur Paris pour le trajet à vélo"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Vélib disponibles à la station Fédération Suffren"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Mobilisation sociale du 1er décembre sans impact RATP et SNCF"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Condamnation d'Emilie König à 16 ans de réclusion"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Procès de la rue de Trévise : amendes requises contre la Ville et le syndic"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Fermeture de la frontière de l'Estonie avec la Russie pour 6 mois"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Plan de force multinationale et gouvernement provisoire à Gaza"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Fête de la Saint Éloi"
-  },
   {
    "date": "2026-12-01",
    "title": "Stabilité des indices boursiers et du Bitcoin"
@@ -1971,7 +1948,63 @@
   {
    "date": "2026-12-08",
    "title": "Menace de recours au 49.3 par Sébastien Lecornu sur le budget de la Sécurité sociale"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Victoire de l'extrême droite AfD en Saxe-Anhalt"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Déclenchement du 49.3 par Sébastien Lecornu sur la Sécu"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "BeIN Sports décroche les droits TV de la Ligue 1"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Attaque houthie sur la tour Kingdom Center à Riyad"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Mort du dessinateur et scénariste Frank Miller à 69 ans"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Match nul 1-1 du PSG face à Aston Villa"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Hermès à 1270 euros, cible de 1280 euros atteinte"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Saint-Gobain acquiert Stachema en République tchèque"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Arrêté municipal insolite sur le père Noël à Saint-Jean-de-Maurienne"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Projet de taxe sur les riches par le maire de New York"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Consortium inédit de 5 géants du BTP pour les réacteurs EPR2"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Inculpation aux États-Unis pour contrebande de puces Nvidia vers la Chine"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Discussions militaires annoncées à Bruxelles sur la sécurité de l'Ukraine"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Action du jour : Crédit Agricole à 16 euros"
   }
  ],
- "last": "2026-12-08"
+ "last": "2026-12-09"
 }
