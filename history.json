@@ -234,6 +234,11 @@
    "date": "2026-12-09",
    "word": "prolégomènes",
    "definition": "Notions préliminaires et introduction explicative indispensables au début d'une étude ou d'un projet."
+  },
+  {
+   "date": "2026-12-10",
+   "word": "Gageure",
+   "definition": "Action, projet ou pari qui paraît impossible ou très difficile à réaliser."
   }
  ],
  "topics": [
@@ -424,6 +429,10 @@
   {
    "date": "2026-12-09",
    "title": "La méthode Lean Startup d'Eric Ries"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Le Grand Paris Express : les coulisses du plus grand chantier d'Europe"
   }
  ],
  "actions": [
@@ -614,6 +623,10 @@
   {
    "date": "2026-12-09",
    "name": "Crédit Agricole"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Schneider Electric"
   }
  ],
  "ia": [
@@ -788,6 +801,10 @@
   {
    "date": "2026-12-09",
    "title": "Les données synthétiques en IA"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Le Benchmark en intelligence artificielle"
   }
  ],
  "ia_news": [
@@ -1522,57 +1539,21 @@
   {
    "date": "2026-12-09",
    "title": "Interdiction de la cryptanalyse par Anthropic sur Claude"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Déploiement mondial de Google Gemini Agent et des Minis"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Nouveau modèle d'OpenAI pour la simulation d'ingénierie"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Partage de renseignements CIA avec les géants de l'IA"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-01",
-   "title": "Stabilité des indices boursiers et du Bitcoin"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Cours d'Hermès à 1280 euros et cible atteinte"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Saint-Gobain investit 250 millions de dollars dans le verre aux USA"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Lancement de la plaque Gyproc Regips A 50 par Saint-Gobain"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Nivea s'excuse pour l'efficacité extrême de son sérum anti-rides"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Robots d'isolation thermique de chantier par Builder Assist"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Rapport Siemens remis à la Commission européenne sur l'IA industrielle"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Alerte de l'Arcep sur la fin des réseaux 2G et 3G"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Condamnation de Nicolas Sarkozy en appel et pourvoi en cassation"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Accord de coalition entre LFI et Les Écologistes pour 2027"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Démission de Pedro Sanchez de la vie politique espagnole"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Nouveaux contrats au Canada et montée au capital de LISEA pour Vinci"
-  },
   {
    "date": "2026-12-02",
    "title": "Reprise des fouilles dans l'affaire Marion Wagon près d'Agen"
@@ -2004,7 +1985,55 @@
   {
    "date": "2026-12-09",
    "title": "Action du jour : Crédit Agricole à 16 euros"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Hommage national à Ginette Kolinka, figure de la mémoire de la Shoah"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "TF1 relance son projet d'acquisition du groupe M6"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "La sonde BepiColombo s'approche de la planète Mercure"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Double succès français en Ligue des champions pour Lens et Lille"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "La Fed relève ses taux de 0,25 point face à l'inflation"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Jensen Huang renonce à son salaire et à ses actions chez Nvidia jusqu'en 2028"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Emmanuel Macron rouvre les consultations sur le calendrier électoral 2027"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Tentative d'attentat au drone contre le président colombien Abelardo de la Espriella"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Saint-Gobain renforce sa chimie de la construction pour soutenir ses marges"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Gifle de l'expert ferroviaire Michel Bosio à Vincent Bolloré au tribunal"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Schneider Electric mise sur les datacenters malgré un repli boursier"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Le Grand Paris Express et le défi d'ingénierie des 68 nouvelles gares"
   }
  ],
- "last": "2026-12-09"
+ "last": "2026-12-10"
 }
