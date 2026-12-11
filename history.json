@@ -239,6 +239,11 @@
    "date": "2026-12-10",
    "word": "Gageure",
    "definition": "Action, projet ou pari qui paraît impossible ou très difficile à réaliser."
+  },
+  {
+   "date": "2026-12-11",
+   "word": "dilatoire",
+   "definition": "Qui est destiné à retarder une décision ou à gagner du temps."
   }
  ],
  "topics": [
@@ -433,6 +438,10 @@
   {
    "date": "2026-12-10",
    "title": "Le Grand Paris Express : les coulisses du plus grand chantier d'Europe"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "L'invention du conteneur maritime par Malcolm McLean"
   }
  ],
  "actions": [
@@ -627,6 +636,10 @@
   {
    "date": "2026-12-10",
    "name": "Schneider Electric"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Alstom"
   }
  ],
  "ia": [
@@ -805,6 +818,10 @@
   {
    "date": "2026-12-10",
    "title": "Le Benchmark en intelligence artificielle"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Le gel de couches (Layer Freezing)"
   }
  ],
  "ia_news": [
@@ -1551,61 +1568,25 @@
   {
    "date": "2026-12-10",
    "title": "Partage de renseignements CIA avec les géants de l'IA"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sortie des modèles vocaux Gemini Transcribe 1 et Live 1"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Publication du modèle d'activité cérébrale Universal Brain Model par Meta"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Déploiement de compétences automatiques et mémoire domestique dans Gemini"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Présentation du modèle d'optimisation de réseaux Theta par Weight Space Labs"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-02",
-   "title": "Reprise des fouilles dans l'affaire Marion Wagon près d'Agen"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Nicolas Sarkozy et ses proches condamnés à verser 5 millions d'euros à la Libye"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Condamnation de Robert Ménard à un an d'inéligibilité"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Décès de l'acteur britannique Michael Caine à 93 ans"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Titre mondial et record du monde pour Léon Marchand sur 200m 4 nages"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Alstom réorganise sa production face aux retards de livraison"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Saint-Gobain acquiert le fabricant tchèque Stachema"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Google réserve un vol Blue Origin pour un centre de données spatial"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Menaces de nouvelles restrictions américaines contre ASML"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Projet européen de quotas de composants locaux dans l'automobile"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Sébastien Lecornu n'exclut pas le 49.3 pour le budget 2027"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Adoption de l'élargissement de l'indemnisation des victimes des essais nucléaires en Polynésie"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Frappes russes meurtrières faisant 24 morts en Ukraine dont dix à Kiev"
-  },
   {
    "date": "2026-12-03",
    "title": "Audition sous serment de Jensen Huang au Congrès sur les puces Nvidia en Chine"
@@ -2033,7 +2014,59 @@
   {
    "date": "2026-12-10",
    "title": "Le Grand Paris Express et le défi d'ingénierie des 68 nouvelles gares"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Investiture de Gadi Eisenkot au poste de Premier ministre d'Israël"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Saisie record de sept tonnes de cocaïne dans l'Atlantique par la Marine nationale"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Hausse de 4 milliards d'euros de l'effort budgétaire pour 2027"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Démission du gouverneur de la banque centrale ukrainienne Andriy Pyshnyy"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Publication du rapport Insee recensant 343 000 sans-abri en France"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Cession par Saint-Gobain de sa distribution nordique pour 728 millions d'euros"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Bâches publicitaires géantes GTA 6 sur les façades de la BNF"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Innovation lyonnaise de reconditionnement lourd pour l'éclairage public"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Chute des marchés à Wall Street après le relèvement des taux par la Fed"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Projet d'impôt sur la fortune en Hongrie sous l'impulsion de Péter Magyar"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "David Lisnard détaille son programme présidentiel dans L'Heure de vérité"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Examen du pourvoi en cassation de Marine Le Pen envisagé pour le 4 mars"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Contrat historique d'Alstom de 1,2 milliard d'euros pour Roissy CDG"
   }
  ],
- "last": "2026-12-10"
+ "last": "2026-12-11"
 }
