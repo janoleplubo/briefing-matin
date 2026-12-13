@@ -249,6 +249,11 @@
    "date": "2026-12-12",
    "word": "contondant",
    "definition": "Qualifie un objet qui blesse par choc ou écrasement sans couper ni percer."
+  },
+  {
+   "date": "2026-12-13",
+   "word": "ataraxie",
+   "definition": "État de tranquillité d'âme absolue et de sérénité imperturbable face aux aléas extérieurs."
   }
  ],
  "topics": [
@@ -451,6 +456,10 @@
   {
    "date": "2026-12-12",
    "title": "L'Art de la guerre de Sun Tzu"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "La théorie de la destruction créatrice de Joseph Schumpeter"
   }
  ],
  "actions": [
@@ -653,6 +662,10 @@
   {
    "date": "2026-12-12",
    "name": "Orange"
+  },
+  {
+   "date": "2026-12-13",
+   "name": "Kering"
   }
  ],
  "ia": [
@@ -839,6 +852,10 @@
   {
    "date": "2026-12-12",
    "title": "Les données synthétiques en IA"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "L'architecture Mamba et les modèles d'état (SSM)"
   }
  ],
  "ia_news": [
@@ -1617,57 +1634,25 @@
   {
    "date": "2026-12-12",
    "title": "Débat sur le TRACE Act et les modèles ouverts"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Sortie du modèle de vision spatiale 3D Molmo 3"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Mode persistant de Codex dans GPT-6.3 Astra"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Dépendance commune aux fournisseurs de données chez les géants de l'IA"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Échec commercial des agents IA autonomes d'Andon Labs"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-03",
-   "title": "Projet de remaniement du gouvernement français envisagé en janvier par Lecornu"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "David Lisnard monte dans les sondages présidentiels et saisit l'Arcom"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Aide militaire américaine autorisée par Donald Trump pour la Syrie"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Pedro Sanchez visé par une enquête de la garde civile espagnole"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "EssilorLuxottica en pourparlers avec Armani et rachat de Mazzucchelli"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Annonce de 3 projets de réacteurs nucléaires SMR par Emmanuel Macron"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Envoi de nouveaux missiles allemands de défense aérienne à l'Ukraine"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Adoption unanime de la loi d'indemnisation des dégâts de sécheresse"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Hausse de 12 millions d'euros par an des crédits des Monuments nationaux"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Bilan climatique 2026 de Météo-France avec une moyenne de 15 degrés"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Saint-Gobain investit 1 milliard d'euros en Inde sur cinq ans"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Lancement de Terlian Mur Préfa Bois par Point.P"
-  },
   {
    "date": "2026-12-04",
    "title": "Spotify lance la fonction Audio Twin dans son Wrapped 2026"
@@ -2099,7 +2084,55 @@
   {
    "date": "2026-12-12",
    "title": "Analyse boursière et recentrage stratégique de Saint-Gobain"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Explosion meurtrière dans une usine d'explosifs en Serbie"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Démission du Premier ministre belge Bart De Wever"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Manifestations en Allemagne contre l'arrivée de l'AfD en Saxe-Anhalt"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Décès de Gérard Filoche et de Jean-Christophe Mitterrand"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Levée du préavis de grève de Noël par les pilotes d'Air France"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Victoire du PSG face au Paris FC lors du derby parisien"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Dispano enrichit son offre bois et outillage chez Saint-Gobain"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Dario Amodei confie consulter son cheval pour ses arbitrages stratégiques"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Accord de libre-échange historique entre le Canada et l'Inde"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Émission d'obligations souveraines Panda en yuans par le Brésil"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Promulgation de la loi sur la réparation résiliente après catastrophe naturelle"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Détail des 4 milliards d'euros d'économies budgétaires pour 2027"
   }
  ],
- "last": "2026-12-12"
+ "last": "2026-12-13"
 }
