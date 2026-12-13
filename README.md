@@ -8,8 +8,8 @@ Chaque nuit, GitHub Actions :
 
 - Lancer à la main : onglet **Actions** → *Briefing du matin* → **Run workflow**.
 - Changer de voix : *Settings → Secrets and variables → Actions → Variables* → `VOICE` (ex. `Puck`, `Charon`, `Fenrir`, `Orus`, `Kore`).
-- `history.json` garde les mots de vocabulaire, les sujets et les actions déjà traités.
+- `history.json` garde les sujets, les actions, les actus et les initiatives déjà traités (le mot du jour a été retiré le 13/12/2026).
 
 ## Musique d'intro
-Chaque matin, un morceau disco-funk/house tiré au hasard dans `music/` ouvre le briefing : montée très douce sur 45 secondes, puis la voix entre par-dessus et la musique s'efface progressivement en fond (façon radio).
+Chaque matin, un morceau disco-funk/house tiré au hasard dans `music/` ouvre le briefing : elle dure pile 1 min 05 (montée douce, fondu de sortie sur les 4 dernières secondes), puis la voix démarre : en sautant deux fois 30 secondes, on tombe juste avant la voix.
 Morceaux de **Kevin MacLeod (incompetech.com)**, sous licence Creative Commons Attribution 4.0 : http://creativecommons.org/licenses/by/4.0/

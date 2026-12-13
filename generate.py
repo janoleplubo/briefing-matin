@@ -98,10 +98,8 @@ def weather():
     H = lambda x: 24 * k + x
     trajet = lambda hs: ", ".join(f"{x}h : {h['precipitation_probability'][H(x)]} pour cent de risque, "
                                   f"{round(h['precipitation'][H(x)], 1)} mm" for x in hs)
-    return (f"Paris : {WMO.get(d['weather_code'][k], 'temps variable')}. Température à 8h : {round(h['temperature_2m'][H(8)])} degrés. "
-            f"Température à 17h : {round(h['temperature_2m'][H(17)])} degrés. Pluie sur la journée : risque maximum "
-            f"{d['precipitation_probability_max'][k]} pour cent, cumul {round(d['precipitation_sum'][k], 1)} mm. "
-            f"Trajet du matin : {trajet((7, 8, 9))}. Trajet du soir : {trajet((17, 18, 19))}.")
+    return (f"Paris : {WMO.get(d['weather_code'][k], 'temps variable')}. ALLER (8h) : {round(h['temperature_2m'][H(8)])} degrés, "
+            f"pluie : {trajet((7, 8, 9))}. RETOUR (17h-18h) : {round(h['temperature_2m'][H(17)])} degrés, pluie : {trajet((17, 18, 19))}.")
 
 
 def velib(code="15105"):
@@ -171,6 +169,37 @@ def saint():
     return txt + (f". Autres fêtés : {', '.join(autres)}" if autres else "")
 
 
+def evangile():
+    """Évangile du jour (AELF) et commentaire des papes (Vatican News). Renvoie un dict ou lève une erreur."""
+    j = get_json(f"https://api.aelf.org/v1/messes/{TODAY}/france")
+    ev = None
+    for m in j.get("messes", []):
+        for l in m.get("lectures", []):
+            if l.get("type") == "evangile":
+                ev = l
+                break
+        if ev:
+            break
+    if not ev:
+        raise RuntimeError("pas d'évangile")
+    texte = clean(re.sub(r"</p>|<br\s*/?>", " ", ev.get("contenu", "")))
+    pape = ""
+    try:
+        page = get(f"https://www.vaticannews.va/fr/evangile-du-jour/{NOW.year}/{NOW.month:02d}/{NOW.day:02d}.html", timeout=30)
+        page = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+        txt = clean(page)
+        i = txt.lower().find("paroles des papes")
+        if i >= 0:
+            pape = txt[i + len("paroles des papes"):i + 2200].strip()
+    except Exception as e:  # noqa
+        log("paroles des papes indisponibles", e)
+    return {"ref": clean(ev.get("ref", "")), "titre": clean(ev.get("titre", "") or ev.get("intro_lue", "")),
+            "texte": texte, "pape": pape}
+
+
+EVANGILE_COURT = 1300  # caractères : au-delà, l'évangile est trop long pour le briefing
+
+
 def births():
     j = get_json(f"https://api.wikimedia.org/feed/v1/wikipedia/fr/onthisday/births/{NOW.month:02d}/{NOW.day:02d}")
     rows = [f"{b['year']} : {b['text']}" for b in j.get("births", []) if b.get("year", 0) >= 1900]
@@ -191,25 +220,31 @@ CAC40 = [("AI.PA", "Air Liquide"), ("AIR.PA", "Airbus"), ("MT.AS", "ArcelorMitta
 
 
 def sujet_mode():
+    """Renvoie (consigne, nombre de mots visé)."""
     r = random.random()
-    if r < 0.45:
-        return ("SUJET LIBRE : choisis toi-même un sujet passionnant adapté au profil de Jean (une entreprise, un entrepreneur "
-                "et comment il a fait fortune, un mécanisme économique ou financier, une crypto ou une technologie, une success "
-                "story française, une notion d'investissement, une innovation dans le bâtiment ou la domotique, un grand "
-                "chantier, une découverte scientifique, un fait historique méconnu...). Exemples du style attendu : « comment "
-                "Bernard Arnault a bâti sa fortune », « masterclass sur Ledger et Éric Larchevêque ».")
-    if r < 0.6:
+    if r < 0.5 or os.environ.get("PREVIEW") == "1":
+        return ("L'HISTOIRE D'UNE GRANDE ENTREPRISE EN 5 MINUTES (Jean adore ce format) : raconte comme un récit l'histoire "
+                "d'une grande entreprise (française ou mondiale, cotée ou non, de n'importe quel secteur) : le fondateur et le "
+                "point de départ, les moments décisifs, les coups de génie et les crises, comment elle gagne de l'argent "
+                "aujourd'hui, et deux ou trois chiffres marquants dont tu es sûr. Exemples du style attendu : « comment Bernard "
+                "Arnault a bâti LVMH », « la saga Michelin », « l'épopée de Xavier Niel et de Free ». Finis par la leçon "
+                "à retenir pour un entrepreneur ou un investisseur.", 750)
+    if r < 0.62:
+        return ("SUJET LIBRE : choisis toi-même un sujet passionnant adapté au profil de Jean (un mécanisme économique ou "
+                "financier, une crypto ou une technologie, une notion d'investissement, une innovation dans le bâtiment ou la "
+                "domotique, un grand chantier, une découverte scientifique, un fait historique méconnu...).", 400)
+    if r < 0.72:
         return ("INNOVATION : raconte une innovation récente ou à venir, dans la tech et l'IA ou dans le bâtiment et les "
                 "matériaux (béton bas carbone, impression 3D de maisons, robots de chantier, BIM, jumeau numérique...) : "
-                "le principe, qui est derrière, où on en est, ce que ça change concrètement.")
-    if r < 0.78:
+                "le principe, qui est derrière, où on en est, ce que ça change concrètement.", 400)
+    if r < 0.84:
         return ("LIVRE OU THÉORIE : explique un livre célèbre (essai, économie, business, classique) ou une théorie connue "
-                "(économie, psychologie, sciences, stratégie) : idée centrale, origine, ce qu'il faut en retenir concrètement.")
-    if r < 0.9:
+                "(économie, psychologie, sciences, stratégie) : idée centrale, origine, ce qu'il faut en retenir concrètement.", 400)
+    if r < 0.92:
         return ("POÉSIE : présente un poème célèbre du domaine public (auteur mort avant 1950 : Hugo, Baudelaire, Verlaine, "
-                "Rimbaud, Apollinaire, La Fontaine...), récite-le ou ses strophes les plus connues s'il est long, puis explique-le simplement.")
+                "Rimbaud, Apollinaire, La Fontaine...), récite-le ou ses strophes les plus connues s'il est long, puis explique-le simplement.", 400)
     return ("ARCHITECTURE : raconte un bâtiment, un architecte ou un courant architectural marquant, avec des détails concrets "
-            "de construction (Jean est conducteur de travaux, il apprécie les détails techniques).")
+            "de construction (Jean est conducteur de travaux, il apprécie les détails techniques).", 400)
 
 
 def github_week():
@@ -313,12 +348,12 @@ def gemini_call(model, body, timeout=180):
 
 
 def write_script(prompt):
-    schema = {"type": "OBJECT", "properties": {"script": {"type": "STRING"}, "mot": {"type": "STRING"},
-              "definition": {"type": "STRING"}, "sujet_titre": {"type": "STRING"},
+    schema = {"type": "OBJECT", "properties": {"script": {"type": "STRING"}, "initiative": {"type": "STRING"},
+              "sujet_titre": {"type": "STRING"},
               "ia_titre": {"type": "STRING"},
               "ia_actus": {"type": "ARRAY", "items": {"type": "STRING"}},
               "actus": {"type": "ARRAY", "items": {"type": "STRING"}}},
-              "required": ["script", "mot", "definition", "sujet_titre", "ia_titre", "ia_actus", "actus"]}
+              "required": ["script", "sujet_titre", "ia_titre", "ia_actus", "actus"]}
     err, best = None, None
     for model in TEXT_MODELS * 2:  # deux tours complets (Gemini sature souvent vers 4-5h)
         if best is not None and best[2] >= 1000:
@@ -362,7 +397,7 @@ def fallback_script(data, action):
            f"Les titres de l'actualité. {titres('fi', 8)}.\n\nLa bourse. "
            + str(data.get('marches', '')).replace('[À CITER] ', '').replace('[SEULEMENT SI ÇA BOUGE FORT] ', '')
            + f"\n\nCôté ia. {titres('ia_fr', 4)}.\n\nBonne journée !")
-    return {"script": txt, "mot": "", "definition": "", "sujet_titre": "", "ia_titre": "", "ia_actus": [], "actus": []}
+    return {"script": txt, "initiative": "", "sujet_titre": "", "ia_titre": "", "ia_actus": [], "actus": []}
 
 
 TTS_STYLE = ""  # aucune consigne : le modèle de voix la lisait à voix haute
@@ -471,14 +506,12 @@ def to_audio(script):
         track = random.choice(tracks)
         STATS["musique"] = track
         log("musique d'intro :", track)
-        # Façon radio : la musique monte très doucement (45 s), la voix entre par-dessus,
-        # la musique passe en fond puis s'efface progressivement sous la voix (jusqu'à 75 s).
-        env = "if(lt(t,45),1,if(lt(t,51),1-(t-45)/6*0.85,0.15*max(0,(75-t)/24)))"
-        flt = ("[0:a]atrim=0:75,asetpts=N/SR/TB,aformat=sample_rates=44100:channel_layouts=mono,"
-               "loudnorm=I=-18:TP=-2,aresample=44100,afade=t=in:st=0:d=45:curve=qua,"
-               f"volume='{env}':eval=frame[m];"
+        # La musique dure pile 1 min 05 : montée douce (35 s), fondu de sortie de 4 s, puis la voix démarre
+        # à 65 s. Jean peut sauter deux fois 30 s et tomber juste avant la voix.
+        flt = ("[0:a]atrim=0:65,asetpts=N/SR/TB,aformat=sample_rates=44100:channel_layouts=mono,"
+               "loudnorm=I=-18:TP=-2,aresample=44100,afade=t=in:st=0:d=35:curve=qua,afade=t=out:st=61:d=4[m];"
                "[1:a]aformat=sample_rates=44100:channel_layouts=mono,loudnorm=I=-16:TP=-1.5,aresample=44100,"
-               "adelay=45000:all=1[v];"
+               "adelay=65000:all=1[v];"
                "[m][v]amix=inputs=2:duration=longest:normalize=0[out]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(music_dir, track), "-i", wav,
                         "-filter_complex", flt, "-map", "[out]", "-ar", "44100", "-ac", "1", "-c:a", "aac", "-b:a", "80k", "-movflags", "+faststart", dest], check=True)
@@ -513,7 +546,7 @@ def republish():
                                  os.path.join(OUT, "briefing.m4a")], capture_output=True, text=True).stdout.strip() or 0)
     with open(HISTORY, encoding="utf-8") as f:
         h = json.load(f)
-    out = {"mot": h["vocab"][-1]["word"], "sujet_titre": h["topics"][-1]["title"]}
+    out = {"sujet_titre": h["topics"][-1]["title"]}
     write_feed(secs, out)
     log("republication faite", round(secs / 60, 1), "minutes")
 
@@ -523,7 +556,7 @@ def main():
         return republish()
     if not KEY:
         sys.exit("GEMINI_API_KEY manquante")
-    hist = {"vocab": [], "topics": [], "actions": [], "ia": [], "ia_news": [], "actus": []}
+    hist = {"vocab": [], "topics": [], "actions": [], "ia": [], "ia_news": [], "actus": [], "initiatives": []}
     if os.path.exists(HISTORY):
         with open(HISTORY, encoding="utf-8") as f:
             hist.update(json.load(f))
@@ -557,6 +590,9 @@ def main():
         "ia_decoder": lambda: atom("https://the-decoder.com/feed/", 12),
         "ia_simon": lambda: atom("https://simonwillison.net/atom/everything/", 10),
         "batiment": lambda: gnews("innovation bâtiment construction BTP when:7d", 12),
+        "bourse_news": lambda: "\n".join([gnews("action bourse Paris titre bondit OR chute OR s'envole OR plonge when:1d", 15),
+                                          gnews("stock shares jump OR plunge OR soar OR tumble when:1d", 10, "en")]),
+        "evangile": evangile,
     }
     if NOW.weekday() == 0 or os.environ.get("PREVIEW") == "1":
         jobs["github"] = github_week
@@ -575,8 +611,6 @@ def main():
     action_data = (f"Cours {q['last']:.2f} {q['cur']}, {pct(q['day'])} sur la dernière séance, {pct(q['range'])} sur un an, "
                    f"plus haut sur un an {q['hi']}, plus bas {q['lo']}.") if isinstance(q, dict) else "(cours indisponible)"
 
-    past_words = [v["word"] for v in hist["vocab"]]
-    revise = random.sample(past_words, min(3, len(past_words))) if NOW.weekday() in (2, 6) and past_words else []
     past_topics = [t["title"] for t in hist["topics"][-60:]]
     past_ia = [t["title"] for t in hist.get("ia", [])[-80:]]
     past_ia_news = [t["title"] for t in hist.get("ia_news", [])[-60:]]
@@ -612,13 +646,32 @@ def main():
                   "sous le seuil avec un prix clairement écrit, n'en parle PAS du tout. N'invente jamais de prix.\n")
         EXTRA = extra
     h = data.get("rms")
-    HERMES_CIBLE = 1280
-    rms_data = (f"Cours {int(round(h['last'] / 10) * 10)} euros (arrondi à la dizaine), cible d'achat de Jean : {HERMES_CIBLE} euros, "
-                f"écart : {int(round((h['last'] - HERMES_CIBLE) / 10) * 10)} euros."
-                if isinstance(h, dict) else "(cours indisponible)")
+    rms_data = f"{int(h['last'])} euros" if isinstance(h, dict) else "(cours indisponible)"
 
-    revision_txt = (f"\n   Puis une petite RÉVISION : demande à Jean s'il se souvient du sens de ces mots déjà vus : "
-                    f"{', '.join(revise)}. Laisse un court suspense, puis redonne la définition de chacun.") if revise else ""
+    # Évangile : de temps en temps, et seulement quand il est court
+    ev = data.get("evangile")
+    EVANGILE_DATA, EVANGILE_TXT = "", ""
+    if (isinstance(ev, dict) and len(ev["texte"]) <= EVANGILE_COURT and ev["pape"]
+            and (random.random() < 0.35 or os.environ.get("PREVIEW") == "1")):
+        EVANGILE_DATA = (f"[ÉVANGILE DU JOUR ({ev['ref']}), traduction liturgique AELF]\n{ev['texte']}\n\n"
+                         f"[CE QU'EN DISENT LES PAPES (Vatican News)]\n{ev['pape']}\n\n")
+        EVANGILE_TXT = ("3 bis. L'évangile du jour (environ 150 à 200 mots), juste après le saint : annonce-le simplement "
+                        "(« l'évangile du jour, selon saint ... »), lis-le EN ENTIER, mot pour mot, tel que fourni dans [ÉVANGILE DU JOUR] "
+                        "(sans la référence chiffrée), puis résume en deux ou trois phrases ce qu'en dit le pape d'après "
+                        "[CE QU'EN DISENT LES PAPES], en nommant le pape. Ton posé et respectueux, sans sermon.\n")
+
+    # Initiative : de temps en temps, une petite nouveauté choisie par l'ia, pour avoir le retour de Jean
+    past_init = [t["title"] for t in hist.get("initiatives", [])[-30:]]
+    INITIATIVE_TXT = ""
+    if random.random() < 0.3 or os.environ.get("PREVIEW") == "1":
+        INITIATIVE_TXT = ("13. La petite nouveauté du jour (environ 80 à 120 mots) : Jean t'a demandé de prendre des initiatives de "
+                          "temps en temps. Propose UNE idée nouvelle de ton choix qui pourrait lui plaire (un mini quiz, un défi du "
+                          "jour, une astuce de chantier, un chiffre fou expliqué, un conseil d'organisation, une question pour faire "
+                          "réfléchir, une recommandation de livre ou de podcast...), annonce-la comme « la petite nouveauté du jour » "
+                          "et termine en disant que Jean peut dire s'il veut la revoir. Initiatives déjà tentées, à ne pas refaire : "
+                          f"{' | '.join(past_init) or 'aucune'}. Donne son titre court dans le champ \"initiative\".\n")
+    sujet_txt, sujet_mots = sujet_mode()
+    total_min, total_max = 1900 + sujet_mots - 400, 2150 + sujet_mots - 400
 
     prompt = f"""Tu écris le texte d'une matinale audio personnelle pour Jean, conducteur de travaux à Paris, curieux d'économie, de bourse, d'entrepreneuriat, de crypto, d'intelligence artificielle, de domotique et de projets techniques.
 Nous sommes le {DATE_LONGUE}. Le texte sera LU À VOIX HAUTE par une voix de synthèse d'animateur radio, juste après une chanson de réveil.
@@ -629,18 +682,19 @@ RÈGLES D'ÉCRITURE (très important) :
 - AUCUN markdown, aucune puce, aucun emoji, aucun astérisque, aucun titre, aucune indication de mise en scène entre crochets. Uniquement du texte à dire, en paragraphes séparés par une ligne vide.
 - Pour la voix : écris "pour cent" au lieu de %, "euros" et "dollars" en toutes lettres, pas d'abréviations obscures, pas d'URL.
 - Écris toujours "ia" en minuscules (jamais "IA" en majuscules), pour que la voix le prononce d'un seul mot.
-- BOURSE : AUCUN chiffre après la virgule, jamais. Arrondis tout à l'unité (cours et variations). Une variation qui s'arrondit à zéro se dit "stable".
+- BOURSE : AUCUN chiffre après la virgule, jamais. Arrondis tout à l'unité (cours et variations), sauf Hermès dont tu dis le nombre exact fourni. Une variation qui s'arrondit à zéro se dit "stable".
 - Transitions naturelles et courtes entre les rubriques.
 - N'invente RIEN de factuel : actus, bourse, saint et anniversaires viennent uniquement des DONNÉES fournies. Pour la culture, n'affirme que ce dont tu es sûr.
-- Longueur totale visée : entre 1900 et 2150 mots (environ 14 minutes), pas plus de 2150.
+- Longueur totale visée : entre {total_min} et {total_max} mots, pas plus de {total_max}.
 
 ORDRE ET DURÉE DES RUBRIQUES :
-1. Bonjour rapide en annonçant TOUJOURS le jour de la semaine et la date (par exemple « Bonjour Jean, nous sommes jeudi 6 novembre »), puis météo à Paris (environ 70 mots). Jean va au travail À VÉLO : donne la température à 8h et à 17h, puis dis clairement s'il va pleuvoir ou non sur le trajet du matin (vers 8h) et du soir (vers 17h-18h). Uniquement ces faits : AUCUN conseil vestimentaire ou d'équipement (pas de gants, veste, cape, etc.). Ne parle PAS du vent, ni du lever ou du coucher du soleil.
-1 bis. Vélib (une phrase) : juste après la météo, le nombre de Vélib verts et de Vélib bleus disponibles à la station Fédération Suffren (écris exactement « Fédération Suffren »), avec l'heure du relevé. Ne parle PAS des places libres. Dis toujours « Vélib » ou « petit Vélib », JAMAIS « vélo en libre-service ». Si la donnée est indisponible, n'en parle pas.
+1. Bonjour rapide en annonçant TOUJOURS le jour de la semaine et la date (par exemple « Bonjour Jean, nous sommes jeudi 6 novembre »), puis la météo en UNE SEULE phrase courte, aller et retour à vélo : température et pluie ou pas à l'aller (8h), puis au retour (17h-18h). Exemple : « Météo : à l'aller 4 degrés et sec, au retour 7 degrés avec de la pluie. » Rien d'autre : pas de ciel, pas de cumul, pas de conseil, pas de vent.
+1 bis. Vélib (une phrase la plus courte possible) : juste après la météo, par exemple « À Fédération Suffren : 5 verts, 2 bleus. » (écris exactement « Fédération Suffren »). Pas d'heure de relevé, pas de places libres, rien d'autre. Si la donnée est indisponible, n'en parle pas.
 2. Les actus de la veille (environ 260 mots) : les 4 à 6 faits les plus importants.
 3. Saint du jour et anniversaires (environ 60 mots, TRÈS rapide) : le saint, puis 2 ou 3 personnalités vraiment connues du grand public nées ce jour.
-4. La bourse (environ 45 mots, COURT et factuel) : toujours le CAC 40, le MSCI World (dis simplement "le MSCI World", l'indice des actions mondiales) et le Bitcoin. Les autres indices marqués "SEULEMENT SI ÇA BOUGE FORT" ne sont cités que si leur variation sur la séance atteint 2 pour cent ou plus ; sinon, résume la tendance mondiale en quelques mots. Ne cite JAMAIS le S&P 500 par son nom sauf mouvement d'au moins 2 pour cent.
-4 bis. Hermès (une ou deux phrases), CHAQUE JOUR, juste après la bourse : donne le cours d'Hermès arrondi à la dizaine d'euros (tel que fourni dans [HERMÈS]) et rappelle à Jean qu'il souhaite acheter l'action à 1280 euros, en disant l'écart. Si le cours est à 1280 euros ou en dessous, dis-le clairement : la cible est atteinte. Pas de conseil d'achat.
+{EVANGILE_TXT}4. La bourse (environ 45 mots, COURT et factuel) : toujours le CAC 40, le MSCI World (dis simplement "le MSCI World", l'indice des actions mondiales) et le Bitcoin. Les autres indices marqués "SEULEMENT SI ÇA BOUGE FORT" ne sont cités que si leur variation sur la séance atteint 2 pour cent ou plus ; sinon, résume la tendance mondiale en quelques mots. Ne cite JAMAIS le S&P 500 par son nom sauf mouvement d'au moins 2 pour cent.
+4 bis. Hermès, CHAQUE JOUR, juste après la bourse : UNE phrase très courte avec uniquement le cours, en reprenant EXACTEMENT le nombre fourni dans [HERMÈS], par exemple « Hermès : 1293 euros. » Rien d'autre : pas de variation, pas de cible, pas d'écart, pas de commentaire.
+4 ter. Les actions qui font l'actu (environ 100 mots) : deux ou trois actions précises (de préférence françaises ou très connues, hors Hermès et Saint-Gobain) qui ont fait parler d'elles en bourse, tirées de [ACTIONS QUI FONT L'ACTU] : le nom, ce qui s'est passé et pourquoi. Pas de conseil.
 5. Saint-Gobain (environ 120 mots), CHAQUE JOUR : le cours et sa variation (arrondis à l'unité), puis les actualités récentes de l'entreprise tirées des titres fournis (contrats, résultats, acquisitions, avis d'analystes, marché de la construction). S'il n'y a rien de neuf par rapport à ce qui a été dit les jours précédents, dis-le en une phrase et rappelle un enjeu de fond du groupe différent de celui d'hier.
 6. L'info rigolote (environ 80 mots) : une ou deux anecdotes vraies, surprenantes et drôles.
 7. La veille ia de pointe (environ 420 mots), CHAQUE JOUR, la rubrique la plus importante : Jean veut être EN AVANCE sur son entourage, pas répéter ce que dit le journal de 20 heures. Ton d'expert qui briefe un initié, précis et concret. Appuie-toi en priorité sur les sources spécialisées [IA - LABOS], [IA - MODÈLES CHINOIS], [IA - NOUVELLES FONCTIONS], [IA - HACKER NEWS], [IA - HUGGING FACE], [IA - RECHERCHE], [IA - THE DECODER] et [IA - SIMON WILLISON] ; la presse généraliste sert seulement de complément. Structure, en enchaînant naturellement :
@@ -653,10 +707,9 @@ ORDRE ET DURÉE DES RUBRIQUES :
 {EXTRA}9. Économie mondiale et macroéconomie (environ 150 mots) : une ou deux informations, avec le mécanisme expliqué.
 10. Politique française et internationale (environ 200 mots).
 11. L'action du jour : {action} (environ 130 mots) : métier, modèle économique, forces et risques, contexte récent, comportement du cours. Pas de conseil d'achat ou de vente.
-12. Le sujet du jour (environ 400 mots), forcément DIFFÉRENT de l'action du jour, de Saint-Gobain et de la notion d'IA : {sujet_mode()}
+12. Le sujet du jour (environ {sujet_mots} mots), forcément DIFFÉRENT de l'action du jour, de Saint-Gobain et de la notion d'IA : {sujet_txt}
    Sujets déjà traités, à NE PAS reprendre : {' | '.join(past_topics) or 'aucun'}.
-13. Le mot du jour (environ 70 mots) : un mot français soutenu, rare ou utile, sa définition et un exemple. Mots déjà vus, à NE PAS reprendre : {', '.join(past_words[-100:]) or 'aucun'}.{revision_txt}
-14. Conclusion d'une phrase, motivante.
+{INITIATIVE_TXT}14. Conclusion d'une phrase, motivante.
 
 DONNÉES DU JOUR :
 [MÉTÉO]
@@ -730,8 +783,11 @@ Titres récents :
 [BÂTIMENT - innovations]
 {data['batiment']}
 
-{IPHONE_DATA}{GITHUB_DATA}[HERMÈS]
+{IPHONE_DATA}{GITHUB_DATA}{EVANGILE_DATA}[HERMÈS]
 {rms_data}
+
+[ACTIONS QUI FONT L'ACTU]
+{data['bourse_news']}
 
 [SAINT-GOBAIN]
 {sgo_data}
@@ -744,7 +800,7 @@ Titres récents :
 [BRIEFING D'HIER (texte déjà entendu par Jean, à ne pas répéter)]
 {veille_txt or '(indisponible)'}
 
-Réponds en JSON avec : "script" (le texte complet à dire), "mot" (le mot du jour), "definition" (sa définition courte), "sujet_titre" (titre court du sujet du jour), "ia_titre" (titre court de la notion d'IA expliquée), "ia_actus" (liste de 3 à 5 titres très courts des actus ia citées dans la rubrique 7, par exemple « sortie de DeepSeek V4 »), "actus" (liste de 8 à 16 titres courts mais précis de TOUTES les autres infos factuelles données aujourd'hui : actus, Saint-Gobain, info rigolote, économie, politique, innovation bâtiment ; par exemple « Saint-Gobain rachète un fabricant canadien de plaques de plâtre »)."""
+Réponds en JSON avec : "script" (le texte complet à dire), "initiative" (titre court de la petite nouveauté du jour, ou chaîne vide s'il n'y en a pas), "sujet_titre" (titre court du sujet du jour), "ia_titre" (titre court de la notion d'IA expliquée), "ia_actus" (liste de 3 à 5 titres très courts des actus ia citées dans la rubrique 7, par exemple « sortie de DeepSeek V4 »), "actus" (liste de 8 à 16 titres courts mais précis de TOUTES les autres infos factuelles données aujourd'hui : actus, Saint-Gobain, info rigolote, économie, politique, innovation bâtiment ; par exemple « Saint-Gobain rachète un fabricant canadien de plaques de plâtre »)."""
 
     try:
         out, model = write_script(prompt)
@@ -770,8 +826,8 @@ Réponds en JSON avec : "script" (le texte complet à dire), "mot" (le mot du jo
     secs = to_audio(script)
     log(f"audio : {secs / 60:.1f} minutes")
 
-    if out.get("mot"):
-        hist["vocab"].append({"date": TODAY, "word": out["mot"], "definition": out["definition"]})
+    if out.get("initiative"):
+        hist.setdefault("initiatives", []).append({"date": TODAY, "title": str(out["initiative"])})
     if out.get("sujet_titre"):
         hist["topics"].append({"date": TODAY, "title": out["sujet_titre"]})
     hist["actions"].append({"date": TODAY, "name": action})
@@ -780,7 +836,7 @@ Réponds en JSON avec : "script" (le texte complet à dire), "mot" (le mot du jo
     hist["actus"] = [a for a in hist.get("actus", []) if a.get("date") != TODAY]
     hist["actus"].extend({"date": TODAY, "title": str(t)} for t in (out.get("actus") or [])[:20])
     hist["last"] = TODAY
-    for k in ("vocab", "topics", "actions", "ia", "ia_news"):
+    for k in ("vocab", "topics", "actions", "ia", "ia_news", "initiatives"):
         hist[k] = hist[k][-400:]
     hist["actus"] = hist["actus"][-120:]
     with open(HISTORY, "w", encoding="utf-8") as f:
@@ -788,7 +844,8 @@ Réponds en JSON avec : "script" (le texte complet à dire), "mot" (le mot du jo
     status = {"date": TODAY, "heure": dt.datetime.now(PARIS).strftime("%H:%M"), "modele_texte": model,
               "mots": len(script.split()), "minutes": round(secs / 60, 1), "voix": STATS["voix"],
               "erreurs": STATS["erreurs"][-5:], "donnees_manquantes": [k for k, v in data.items() if v == "(indisponible)"],
-              "musique": STATS.get("musique")}
+              "musique": STATS.get("musique"), "initiative": out.get("initiative", ""),
+              "evangile": bool(EVANGILE_DATA)}
     with open(os.path.join(ROOT, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
 
@@ -798,7 +855,6 @@ Réponds en JSON avec : "script" (le texte complet à dire), "mot" (le mot du jo
 audio{{width:100%}}@media(prefers-color-scheme:dark){{body{{background:#161615;color:#ecebe6}}}}</style></head><body>
 <h1>Briefing du {html.escape(DATE_LONGUE)}</h1><audio controls src="briefing.m4a"></audio>
 {'' if not STATS.get('musique') else ''}<p><small>Musique d'intro : « {html.escape(str(STATS.get('musique', '')).replace('_', ' ').replace('.mp3', ''))} », Kevin MacLeod (incompetech.com), licence CC BY 4.0.</small></p>
-<p>Mot du jour : <b>{html.escape(out['mot'])}</b> — {html.escape(out['definition'])}</p>
 {''.join(f'<p>{html.escape(p)}</p>' for p in script.split(chr(10) + chr(10)))}</body></html>""")
     write_feed(secs, out)
     log("terminé, modèle texte :", model)
@@ -868,7 +924,7 @@ def _feed(secs, out, src, feed_name, show, extra_min):
     dur = f"{int(secs // 60) + extra_min}:00"
     pub = email.utils.format_datetime(NOW)
     titre = f"Briefing du {DATE_LONGUE}"
-    desc = f"Mot du jour : {out['mot']}. Sujet : {out['sujet_titre']}. Musique d'intro : Kevin MacLeod (incompetech.com), CC BY 4.0."
+    desc = f"Sujet : {out.get('sujet_titre', '')}. Musique d'intro : Kevin MacLeod (incompetech.com), CC BY 4.0."
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
