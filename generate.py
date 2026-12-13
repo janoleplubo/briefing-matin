@@ -171,7 +171,8 @@ def saint():
 
 def evangile():
     """Évangile du jour (AELF) et commentaire des papes (Vatican News). Renvoie un dict ou lève une erreur."""
-    j = get_json(f"https://api.aelf.org/v1/messes/{TODAY}/france")
+    jour = NOW + dt.timedelta(days=1 if NOW.hour >= 18 else 0)  # après 18h (aperçu la veille) : celui du lendemain
+    j = get_json(f"https://api.aelf.org/v1/messes/{jour:%Y-%m-%d}/france")
     ev = None
     for m in j.get("messes", []):
         for l in m.get("lectures", []):
@@ -185,7 +186,7 @@ def evangile():
     texte = clean(re.sub(r"</p>|<br\s*/?>", " ", ev.get("contenu", "")))
     pape = ""
     try:
-        page = get(f"https://www.vaticannews.va/fr/evangile-du-jour/{NOW.year}/{NOW.month:02d}/{NOW.day:02d}.html", timeout=30)
+        page = get(f"https://www.vaticannews.va/fr/evangile-du-jour/{jour.year}/{jour.month:02d}/{jour.day:02d}.html", timeout=30)
         page = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
         txt = clean(page)
         i = txt.lower().find("paroles des papes")
@@ -193,6 +194,8 @@ def evangile():
             pape = txt[i + len("paroles des papes"):i + 2200].strip()
     except Exception as e:  # noqa
         log("paroles des papes indisponibles", e)
+    log(f"évangile {ev.get('ref')} : {len(texte)} caractères (court si <= {EVANGILE_COURT}), paroles des papes : {len(pape)} caractères"
+        + ("" if pape else f", extrait de la page : {txt[:300] if 'txt' in dir() else '?'}"))
     return {"ref": clean(ev.get("ref", "")), "titre": clean(ev.get("titre", "") or ev.get("intro_lue", "")),
             "texte": texte, "pape": pape}
 
