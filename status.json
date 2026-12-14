@@ -1,10 +1,11 @@
 {
- "date": "2026-12-13",
- "heure": "02:47",
+ "date": "2026-12-14",
+ "heure": "02:49",
  "modele_texte": "gemini-3.8-flash",
- "mots": 2168,
- "minutes": 11.9,
+ "mots": 2629,
+ "minutes": 13.8,
  "voix": [
+  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -13,7 +14,10 @@
  ],
  "erreurs": [],
  "donnees_manquantes": [
+  "ia_innov",
   "ia_chine"
  ],
- "musique": "Disco_con_Tutti.mp3"
+ "musique": "Funky_Chunk.mp3",
+ "initiative": "",
+ "evangile": true
 }

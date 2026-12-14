@@ -460,6 +460,10 @@
   {
    "date": "2026-12-13",
    "title": "La théorie de la destruction créatrice de Joseph Schumpeter"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "L'épopée de Caterpillar et la conquête des chantiers"
   }
  ],
  "actions": [
@@ -666,6 +670,10 @@
   {
    "date": "2026-12-13",
    "name": "Kering"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "ArcelorMittal"
   }
  ],
  "ia": [
@@ -856,6 +864,10 @@
   {
    "date": "2026-12-13",
    "title": "L'architecture Mamba et les modèles d'état (SSM)"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Le DPO ou l'optimisation directe des préférences"
   }
  ],
  "ia_news": [
@@ -1650,57 +1662,25 @@
   {
    "date": "2026-12-13",
    "title": "Échec commercial des agents IA autonomes d'Andon Labs"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Publication d'AlphaFold Kinome par Google DeepMind"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Sortie du modèle compact Nanbeige 4.3 de 3 milliards de paramètres"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Refonte de Gemini Live avec saisie texte et voix simultanée"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Chiffrement HDMI HDCP 2 compromis par un agent IA"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-04",
-   "title": "Spotify lance la fonction Audio Twin dans son Wrapped 2026"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Air France-KLM devient Aravel Group"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Appel à projets de l'AQC pour lever les freins au réemploi des matériaux"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Coût économique de l'été 2026 évalué à 112 milliards d'euros en Europe"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Ouverture de deux enquêtes visant Sébastien Chenu (RN)"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Garde à vue de Frédéric Chatillon et Axel Loustau pour frais de campagne RN"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Moscou convoque les ambassadeurs français et britannique suite à un faux document"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Élection unanime de Christine Lagarde à la présidence du Forum de Davos"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Condamnation de John Bolton à six mois de prison pour rétention de secrets d'État"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Mise en examen et contrôle judiciaire de Frédéric Chatillon et Axel Loustau"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Hommage national aux Invalides aux victimes de l'attentat de Trappes"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Suppression par Meta de 1,8 million de comptes de sextorsion au Nigeria et en Côte d'Ivoire"
-  },
   {
    "date": "2026-12-05",
    "title": "Saint-Gobain ouvre une ligne de laine de roche de 120 000 tonnes en Tchéquie"
@@ -2132,7 +2112,56 @@
   {
    "date": "2026-12-13",
    "title": "Détail des 4 milliards d'euros d'économies budgétaires pour 2027"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Mort de l'acteur Lee Majors à l'âge de 87 ans"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Vote des Écologistes pour une coalition avec LFI et retrait de Marine Tondelier"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Meeting de campagne de David Lisnard à Lyon réunissant 15 000 personnes"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Virage diplomatique du nouveau gouvernement israélien sur Gaza"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Explosion dans une mine de charbon en Inde piégeant 40 mineurs"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Victoire de l'OM face à Lyon et succès de Lou Jeanmonnot en biathlon"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Prêt d'État de 4 millions d'euros pour la reprise de Duralex"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Grève contre la concurrence sur le RER A et le Transilien"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Recours des compagnies aériennes contre l'extension des aéroports parisiens"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Déplacement d'Emmanuel Macron à Saint-Martin avant le G20 de Miami"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Fuite de données clients chez Point.P après une cyberattaque"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Smartphone volé localisé à Kaboul avec appel insolite aux autorités"
   }
  ],
- "last": "2026-12-13"
+ "initiatives": [],
+ "last": "2026-12-14"
 }
