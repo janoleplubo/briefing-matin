@@ -468,6 +468,10 @@
   {
    "date": "2026-12-15",
    "title": "L'épopée des grues à tour Potain"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "L'effet checklist d'Atul Gawande"
   }
  ],
  "actions": [
@@ -682,6 +686,10 @@
   {
    "date": "2026-12-15",
    "name": "Bureau Veritas"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Michelin"
   }
  ],
  "ia": [
@@ -880,6 +888,10 @@
   {
    "date": "2026-12-15",
    "title": "Le Beam Search"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "La recherche arborescente de Monte-Carlo (MCTS)"
   }
  ],
  "ia_news": [
@@ -1706,57 +1718,25 @@
   {
    "date": "2026-12-15",
    "title": "Claude permet de créer des widgets personnalisés sur mobile"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Gemini Decision 2 de Google DeepMind"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Kling 4.5 Preview génère 45 secondes de vidéo"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Computer Use en tâche de fond sur Mac pour Gemini"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Étude de délégation d'agents par Perplexity"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-06",
-   "title": "La vogue insolite du tourisme du beurre gourmet français chez les étrangers"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Patrick Artus met en garde contre une double crise financière dans l'OCDE"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Retournement du marché de l'emploi dans les métiers de la RSE"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Marine Le Pen annonce sa quatrième et dernière candidature présidentielle"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Jean-Luc Mélenchon au Havre appelle à élargir la base électorale de LFI"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Yaël Braun-Pivet propose la suppression du 49.3 et la proportionnelle intégrale"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Gadi Eisenkot annonce la formation d'un gouvernement de coalition en Israël"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Crash d'un F-16 américain près de l'Iran abattu par un tir ami"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Attaque de drone houthie contre la tour Al-Faisaliah à Riyad"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Présentation du plan gouvernemental Vivre à +4°C doté de 50 milliards d'euros"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Victoire de Max Verstappen au dernier Grand Prix de Formule 1 d'Abu Dhabi"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Saint-Gobain finalise la vente de sa distribution en Scandinavie"
-  },
   {
    "date": "2026-12-07",
    "title": "Soupçons de mensonge sur le livre de marathon en Corée du Nord d'Anne-Isabelle Tollet"
@@ -2188,6 +2168,54 @@
   {
    "date": "2026-12-15",
    "title": "Pyongyang annonce accélérer son programme militaire et nucléaire"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Échange historique de plus de 3000 prisonniers entre l'Ukraine et la Russie"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Clôture du G20 de Miami sans mention de l'Ukraine dans la déclaration"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Extinction définitive du réseau mobile 2G en France"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Vinci menace d'augmenter ses péages face à la hausse fiscale"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "L'Agence spatiale européenne lance des études pour un vol habité autonome"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "L'Ultra-Trail du Mont-Blanc délocalise des courses hors de Chamonix"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Stellantis suspend la production d'usines en Amérique du Nord"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Saint-Gobain PAM renforce ses canalisations durables en fonte ductile"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Un automobiliste de l'Oise arrêté avec une voiture recouverte de guirlandes"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Les chemins de fer italiens investissent 200 milliards d'euros"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Renaissance conteste des mesures fiscales rétroactives du budget 2027"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Fin des sanctions de l'article 7 européen contre la Hongrie"
   }
  ],
  "initiatives": [
@@ -2196,5 +2224,5 @@
    "title": "Le défi du quart d'heure sécurité inversé"
   }
  ],
- "last": "2026-12-15"
+ "last": "2026-12-16"
 }

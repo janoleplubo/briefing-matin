@@ -1,11 +1,10 @@
 {
- "date": "2026-12-15",
- "heure": "02:47",
+ "date": "2026-12-16",
+ "heure": "00:34",
  "modele_texte": "gemini-3.8-flash",
- "mots": 2428,
- "minutes": 12.9,
+ "mots": 2218,
+ "minutes": 12.0,
  "voix": [
-  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -14,7 +13,7 @@
  ],
  "erreurs": [],
  "donnees_manquantes": [],
- "musique": "Hustle.mp3",
- "initiative": "Le défi du quart d'heure sécurité inversé",
+ "musique": "Funky_Chunk.mp3",
+ "initiative": "",
  "evangile": false
 }
