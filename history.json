@@ -464,6 +464,10 @@
   {
    "date": "2026-12-14",
    "title": "L'épopée de Caterpillar et la conquête des chantiers"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "L'épopée des grues à tour Potain"
   }
  ],
  "actions": [
@@ -674,6 +678,10 @@
   {
    "date": "2026-12-14",
    "name": "ArcelorMittal"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Bureau Veritas"
   }
  ],
  "ia": [
@@ -868,6 +876,10 @@
   {
    "date": "2026-12-14",
    "title": "Le DPO ou l'optimisation directe des préférences"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Le Beam Search"
   }
  ],
  "ia_news": [
@@ -1678,69 +1690,25 @@
   {
    "date": "2026-12-14",
    "title": "Chiffrement HDMI HDCP 2 compromis par un agent IA"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "OpenAI dévoile Skydive pour piloter l'ordinateur par la voix en temps réel"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "OpenAI lance le modèle frontière GPT-6.3 Astra"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "DeepSeek déploie la mise à jour V4.1-Flash-1214 avec appels d'outils parallèles"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Claude permet de créer des widgets personnalisés sur mobile"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-05",
-   "title": "Saint-Gobain ouvre une ligne de laine de roche de 120 000 tonnes en Tchéquie"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Largage de tracts antigouvernementaux depuis un avion canadien sur La Havane"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Réouverture officielle du magasin BHV Marais après sa fermeture administrative"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Chute paradoxale du chômage américain à 4% par contraction de la population active"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Report à octobre 2027 des négociations de l'OMI sur la décarbonation maritime"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Débat présidentiel 2027 au Grand Palais sur l'intelligence artificielle"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Frictions entre les préfets et LFI après des propos du député Thomas Portes"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Léon Marchand sacré champion du monde du 400m 4 nages avec record mondial"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Isack Hadjar signe sa première pole position en Formule 1 à Abu Dhabi"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Exécution militaire de Nidal Hasan par peloton au Texas"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Frappes russes meurtrières faisant au moins huit morts en Ukraine"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Paris veut renommer l'avenue Lamoricière en hommage à Malik Oussekine"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Grève des marins remorqueurs reconduite dans les ports français"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Saint-Gobain mise sur l'économie circulaire et le recyclage des vitrages"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Intermarché relance son loup publicitaire avec un louveteau pour Noël"
-  },
   {
    "date": "2026-12-06",
    "title": "La vogue insolite du tourisme du beurre gourmet français chez les étrangers"
@@ -2160,8 +2128,73 @@
   {
    "date": "2026-12-14",
    "title": "Smartphone volé localisé à Kaboul avec appel insolite aux autorités"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Mort du cacique Raoni à l'âge de 94 ans"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Tensions autour de l'hommage national à Ginette Kolinka"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "La BCE dévoile le design des futurs billets en euros"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Pérennisation des titres-restaurant pour les courses en supermarché"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Condamnation de Madjaliwa Safari pour complicité de génocide au Rwanda"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Suppression de 475 postes chez le promoteur Nexity"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Puma chute de 12 pour cent après un avertissement sur résultats"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Saint-Gobain cède ses activités Optimera en Europe du Nord pour 728 millions d'euros"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Meta crée une pénurie mondiale en rachetant les stocks de scanners industriels"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "La start-up Kompa lève 1,5 million d'euros pour digitaliser la paperasse du BTP"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Accord commercial bilatéral signé entre les États-Unis et l'Inde au G20"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Tensions sur le salaire minimum en Turquie face à 30 pour cent d'inflation"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Validation du volet recettes du budget 2027 à l'Assemblée nationale"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Gabriel Attal confirme le maintien de sa candidature présidentielle sans primaire"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Pyongyang annonce accélérer son programme militaire et nucléaire"
   }
  ],
- "initiatives": [],
- "last": "2026-12-14"
+ "initiatives": [
+  {
+   "date": "2026-12-15",
+   "title": "Le défi du quart d'heure sécurité inversé"
+  }
+ ],
+ "last": "2026-12-15"
 }
