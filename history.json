@@ -472,6 +472,10 @@
   {
    "date": "2026-12-16",
    "title": "L'effet checklist d'Atul Gawande"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Livre Good to Great de Jim Collins"
   }
  ],
  "actions": [
@@ -690,6 +694,10 @@
   {
    "date": "2026-12-16",
    "name": "Michelin"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Sanofi"
   }
  ],
  "ia": [
@@ -892,6 +900,10 @@
   {
    "date": "2026-12-16",
    "title": "La recherche arborescente de Monte-Carlo (MCTS)"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Le chunking dans les modèles d'ia"
   }
  ],
  "ia_news": [
@@ -1734,73 +1746,29 @@
   {
    "date": "2026-12-16",
    "title": "Étude de délégation d'agents par Perplexity"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Sortie du modèle de cybersécurité Gemini Titanium"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Lancement de Gemini 4 Argon par Google"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Publication du modèle DeepSeek V4.1 Flash"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Création de widgets mobiles sur Claude"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Contrôle vocal d'ordinateur en temps réel avec OpenAI Skydive"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-07",
-   "title": "Soupçons de mensonge sur le livre de marathon en Corée du Nord d'Anne-Isabelle Tollet"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Le foie gras profite de l'accord sanitaire post-Brexit au Royaume-Uni"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Intensification de l'espionnage technologique chinois sur les puces Nvidia"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Premier grand meeting de campagne présidentielle de Raphaël Glucksmann à La Villette"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Déplacement de Marine Le Pen à Rome auprès de Giorgia Meloni"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Effondrement boursier de l'action Stellantis à 3,18 euros"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Montée en puissance de la préfabrication hors-site bois et paille dans le BTP"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Réouverture de l'enquête préliminaire sur la mort de Morgane après son appel au Samu"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Annonce de 60 000 places dans le supérieur et 100 000 bourses par Sébastien Lecornu"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Publication des premières images d'astronomie du télescope Roman par la Nasa"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Mort en détention du tueur en série Francis Heaulme à l'âge de 67 ans"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Inondations destructrices et glissements de terrain provoqués par El Niño en Équateur"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Qualification des Bleues du handball pour le tour principal de l'Euro 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Saint-Gobain finalise l'acquisition de l'américain D.S. Brown pour les infrastructures"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Vincent Bolloré giflé à son arrivée au tribunal de Paris"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Épisode insolite de neige industrielle polluée dans l'Est de la France"
-  },
   {
    "date": "2026-12-08",
    "title": "Panneaux isolants en carton alvéolaire recyclé pour le bâtiment durable"
@@ -2216,13 +2184,81 @@
   {
    "date": "2026-12-16",
    "title": "Fin des sanctions de l'article 7 européen contre la Hongrie"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Décision de la Cour de cassation sur les QPC de Marine Le Pen"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Utilisation des 49.3 par Sébastien Lecornu sur le budget 2027"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Appel à la mobilisation contre la vie chère le 19 décembre"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Peine requise contre Vincent Bolloré pour corruption au Togo"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Prévisions de croissance de l'Insee pour début 2027"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Victoire du PSG en Coupe intercontinentale"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "STMicroelectronics signe un accord majeur avec Amazon"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Renault dépasse Stellantis en valorisation boursière"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Rénovation thermique de l'immeuble Avant-Seine par Saint-Gobain Glass"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Enquête ouverte contre l'influenceuse Johanna Clermont en Ukraine"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Semaine de 5 jours de travail instaurée au Brésil"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "L'Oréal et EssilorLuxottica entrent au capital d'Armani"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Pablo Hernandez de Cos nommé futur président de la BCE"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Adoption de la loi logement à l'Assemblée nationale"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Inéligibilité définitive d'Ary Chalus confirmée en cassation"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Essais annoncés de l'intercepteur antibalistique franco-ukrainien Freyja"
   }
  ],
  "initiatives": [
   {
    "date": "2026-12-15",
    "title": "Le défi du quart d'heure sécurité inversé"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Le rituel du débrief des victoires de chantier"
   }
  ],
- "last": "2026-12-16"
+ "last": "2026-12-17"
 }
