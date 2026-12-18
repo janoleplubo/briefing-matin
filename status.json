@@ -1,10 +1,11 @@
 {
- "date": "2026-12-17",
- "heure": "02:47",
+ "date": "2026-12-18",
+ "heure": "02:52",
  "modele_texte": "gemini-3.6-flash",
- "mots": 1798,
- "minutes": 9.8,
+ "mots": 2248,
+ "minutes": 12.5,
  "voix": [
+  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -12,10 +13,13 @@
  ],
  "erreurs": [
   "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
-  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are"
+  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
+  "gemini-3.6-flash: The read operation timed out"
  ],
- "donnees_manquantes": [],
+ "donnees_manquantes": [
+  "bourse_news"
+ ],
  "musique": "Disco_Medusae.mp3",
- "initiative": "Le rituel du débrief des victoires de chantier",
- "evangile": false
+ "initiative": "",
+ "evangile": true
 }

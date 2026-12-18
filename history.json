@@ -476,6 +476,10 @@
   {
    "date": "2026-12-17",
    "title": "Livre Good to Great de Jim Collins"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "L'épopée d'Air Liquide"
   }
  ],
  "actions": [
@@ -698,6 +702,10 @@
   {
    "date": "2026-12-17",
    "name": "Sanofi"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "L'Oréal"
   }
  ],
  "ia": [
@@ -904,6 +912,10 @@
   {
    "date": "2026-12-17",
    "title": "Le chunking dans les modèles d'ia"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "L'IA incarnée (Embodied AI)"
   }
  ],
  "ia_news": [
@@ -1766,65 +1778,25 @@
   {
    "date": "2026-12-17",
    "title": "Contrôle vocal d'ordinateur en temps réel avec OpenAI Skydive"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Lancement de la famille Mistral 5 et NemoChonk"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Dévoilement du modèle robotique π1 par Physical Intelligence"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Déploiement de la dictée vocale Quick Write sur Claude Desktop"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Lancement du programme de recherche Claude Conjectures par Anthropic"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-08",
-   "title": "Panneaux isolants en carton alvéolaire recyclé pour le bâtiment durable"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Refonte des règles de concurrence européenne pour créer des champions industriels"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Accord social chez Mercedes-Benz prévoyant 2,5 heures de travail non rémunérées en plus"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Menace de recours au 49.3 par Sébastien Lecornu sur le budget de la Sécurité sociale"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Victoire de l'extrême droite AfD en Saxe-Anhalt"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Déclenchement du 49.3 par Sébastien Lecornu sur la Sécu"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "BeIN Sports décroche les droits TV de la Ligue 1"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Attaque houthie sur la tour Kingdom Center à Riyad"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Mort du dessinateur et scénariste Frank Miller à 69 ans"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Match nul 1-1 du PSG face à Aston Villa"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Hermès à 1270 euros, cible de 1280 euros atteinte"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Saint-Gobain acquiert Stachema en République tchèque"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Arrêté municipal insolite sur le père Noël à Saint-Jean-de-Maurienne"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Projet de taxe sur les riches par le maire de New York"
-  },
   {
    "date": "2026-12-09",
    "title": "Consortium inédit de 5 géants du BTP pour les réacteurs EPR2"
@@ -2248,6 +2220,62 @@
   {
    "date": "2026-12-17",
    "title": "Essais annoncés de l'intercepteur antibalistique franco-ukrainien Freyja"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Le Congrès américain annule le veto de Donald Trump sur l'affaire Epstein"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Validation de la légitime défense renforcée par le Conseil constitutionnel"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Révélation sur la revente à prix négatif de Pimkie par la famille Mulliez"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Dégâts majeurs sur 200 km de rails après le déraillement sur Paris-Toulouse"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Inscription de la fin du devoir conjugal dans le Code civil"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Disparition du journaliste Serge Moati à l'âge de 80 ans"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Recyclage de pare-brise et rachats stratégiques aux États-Unis par Saint-Gobain"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Départ des derniers pandas du zoo de Beauval vers la Chine"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Arrestation dans les Pyrénées-Orientales d'un fugitif en cavale depuis 14 ans"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Inauguration d'une halle de recherche sur la construction durable à l'ESTP Cachan"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Relèvement du taux directeur de la BCE à 2,75 %"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Interdiction de l'importation de voitures chinoises aux États-Unis"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Création d'une taxe de 5 % sur les réseaux sociaux au Brésil"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Relaxation en appel de François Bayrou dans l'affaire des assistants du MoDem"
   }
  ],
  "initiatives": [
@@ -2260,5 +2288,5 @@
    "title": "Le rituel du débrief des victoires de chantier"
   }
  ],
- "last": "2026-12-17"
+ "last": "2026-12-18"
 }
