@@ -480,6 +480,10 @@
   {
    "date": "2026-12-18",
    "title": "L'épopée d'Air Liquide"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "La congélation des sols en ingénierie souterraine"
   }
  ],
  "actions": [
@@ -706,6 +710,10 @@
   {
    "date": "2026-12-18",
    "name": "L'Oréal"
+  },
+  {
+   "date": "2026-12-19",
+   "name": "AXA"
   }
  ],
  "ia": [
@@ -916,6 +924,10 @@
   {
    "date": "2026-12-18",
    "title": "L'IA incarnée (Embodied AI)"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Le RLVR ou l'apprentissage par renforcement à récompenses vérifiables"
   }
  ],
  "ia_news": [
@@ -1794,57 +1806,29 @@
   {
    "date": "2026-12-18",
    "title": "Lancement du programme de recherche Claude Conjectures par Anthropic"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Lancement de Gemini Helium par Google"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Déploiement de GPT-Live-1.2 avec vidéo plein duplex par OpenAI"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Fermeture annoncée de la plateforme ERNIE Agent par Baidu"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Accélération du passage au chiffrement post-quantique chez Microsoft"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Démission d'un chercheur clé de Google alertant sur un accident majeur"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-09",
-   "title": "Consortium inédit de 5 géants du BTP pour les réacteurs EPR2"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Inculpation aux États-Unis pour contrebande de puces Nvidia vers la Chine"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Discussions militaires annoncées à Bruxelles sur la sécurité de l'Ukraine"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Action du jour : Crédit Agricole à 16 euros"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Hommage national à Ginette Kolinka, figure de la mémoire de la Shoah"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "TF1 relance son projet d'acquisition du groupe M6"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "La sonde BepiColombo s'approche de la planète Mercure"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Double succès français en Ligue des champions pour Lens et Lille"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "La Fed relève ses taux de 0,25 point face à l'inflation"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Jensen Huang renonce à son salaire et à ses actions chez Nvidia jusqu'en 2028"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Emmanuel Macron rouvre les consultations sur le calendrier électoral 2027"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Tentative d'attentat au drone contre le président colombien Abelardo de la Espriella"
-  },
   {
    "date": "2026-12-10",
    "title": "Saint-Gobain renforce sa chimie de la construction pour soutenir ses marges"
@@ -2276,6 +2260,54 @@
   {
    "date": "2026-12-18",
    "title": "Relaxation en appel de François Bayrou dans l'affaire des assistants du MoDem"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Adoption définitive du budget 2027 et 60 milliards d'euros d'économies"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Condamnation de Luigi Mangione à 35 ans de prison pour le meurtre du patron d'assurance santé"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Liquidation judiciaire annoncée du BHV avec 660 licenciements"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Démission de Valeri Zaloujny de son poste d'ambassadeur d'Ukraine au Royaume-Uni"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Accord salarial chez TotalEnergies avec hausse de 2400 euros et prime exceptionnelle"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Qualification des Bleues en finale de l'Euro de handball après victoire contre la Norvège"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Rebond boursier de Nexans et plongeon de 34 pour cent de Nanobiotix"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Lancement de la technologie Terlian par Point P pour valoriser les déblais de terrassement"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Pari d'initié d'un militaire américain sur Polymarket lors de la capture de Maduro"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Polémique de l'Élysée sur le faux stage du jeune Hamza La Douane"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Relèvement du taux directeur par la Banque du Japon et impact sur le carry trade"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Chute de 42 pour cent du trafic maritime dans le détroit d'Ormuz après 200 attaques"
   }
  ],
  "initiatives": [
@@ -2288,5 +2320,5 @@
    "title": "Le rituel du débrief des victoires de chantier"
   }
  ],
- "last": "2026-12-18"
+ "last": "2026-12-19"
 }
