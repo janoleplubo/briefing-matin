@@ -484,6 +484,10 @@
   {
    "date": "2026-12-19",
    "title": "La congélation des sols en ingénierie souterraine"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "La coupole en béton non armé du Panthéon de Rome"
   }
  ],
  "actions": [
@@ -714,6 +718,10 @@
   {
    "date": "2026-12-19",
    "name": "AXA"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "Teleperformance"
   }
  ],
  "ia": [
@@ -928,6 +936,10 @@
   {
    "date": "2026-12-19",
    "title": "Le RLVR ou l'apprentissage par renforcement à récompenses vérifiables"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "L'attention Flash (FlashAttention)"
   }
  ],
  "ia_news": [
@@ -1826,69 +1838,25 @@
   {
    "date": "2026-12-19",
    "title": "Démission d'un chercheur clé de Google alertant sur un accident majeur"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Publication du modèle ouvert de code Muse Glimmer 1.5 par Meta"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Dévoilement du langage de programmation formel Rattle par Anthropic"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Exploitation d'une faille de simulation financière par GPT-6.3 Astra"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Reconstitution de documents déchiquetés d'Epstein par un modèle d'IA"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-10",
-   "title": "Saint-Gobain renforce sa chimie de la construction pour soutenir ses marges"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Gifle de l'expert ferroviaire Michel Bosio à Vincent Bolloré au tribunal"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Schneider Electric mise sur les datacenters malgré un repli boursier"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Le Grand Paris Express et le défi d'ingénierie des 68 nouvelles gares"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Investiture de Gadi Eisenkot au poste de Premier ministre d'Israël"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Saisie record de sept tonnes de cocaïne dans l'Atlantique par la Marine nationale"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Hausse de 4 milliards d'euros de l'effort budgétaire pour 2027"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Démission du gouverneur de la banque centrale ukrainienne Andriy Pyshnyy"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Publication du rapport Insee recensant 343 000 sans-abri en France"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Cession par Saint-Gobain de sa distribution nordique pour 728 millions d'euros"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Bâches publicitaires géantes GTA 6 sur les façades de la BNF"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Innovation lyonnaise de reconditionnement lourd pour l'éclairage public"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Chute des marchés à Wall Street après le relèvement des taux par la Fed"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Projet d'impôt sur la fortune en Hongrie sous l'impulsion de Péter Magyar"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "David Lisnard détaille son programme présidentiel dans L'Heure de vérité"
-  },
   {
    "date": "2026-12-11",
    "title": "Examen du pourvoi en cassation de Marine Le Pen envisagé pour le 4 mars"
@@ -2308,6 +2276,66 @@
   {
    "date": "2026-12-19",
    "title": "Chute de 42 pour cent du trafic maritime dans le détroit d'Ormuz après 200 attaques"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Mobilisation contre la vie chère du 19 décembre en berne avec 662 interpellations"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Trois navires marchands attaqués par des drones russes en mer Noire"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Piratage d'Arkéa : préjudice réévalué à 220 millions d'euros et 9 mises en examen"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "La tempête Diane frappe le littoral atlantique avec des rafales à 100 km/h"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Décès du dessinateur belge François Walthéry, créateur de Natacha"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Deezer enregistre son premier bénéfice net historique et bondit en bourse"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "L'action Stellantis sous pression face aux baisses de marges"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Saint-Gobain : Fabre & Lebeau accélère dans l'usinage bois sur mesure"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Saint-Gobain sécurise ses approvisionnements de papier aux États-Unis"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Ruée annuelle sur les calendriers porte-bonheur des banques en Corée du Sud"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Signature de l'accord définitif de rachat de SFR par Bouygues, Free et Orange"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "L'Allemagne acquiert 50 % de KNDS à parité avec l'État français"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Examen à l'Assemblée nationale en février du projet de loi casseurs-payeurs"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Cuba met en garde les États-Unis contre toute menace militaire"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Violents heurts à Tel-Aviv lors de manifestations contre le gouvernement"
   }
  ],
  "initiatives": [
@@ -2318,7 +2346,11 @@
   {
    "date": "2026-12-17",
    "title": "Le rituel du débrief des victoires de chantier"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Le micro-chiffrage flash"
   }
  ],
- "last": "2026-12-19"
+ "last": "2026-12-20"
 }
