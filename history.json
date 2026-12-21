@@ -488,6 +488,10 @@
   {
    "date": "2026-12-20",
    "title": "La coupole en béton non armé du Panthéon de Rome"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Le réseau d'eau non potable de Paris"
   }
  ],
  "actions": [
@@ -722,6 +726,10 @@
   {
    "date": "2026-12-20",
    "name": "Teleperformance"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Veolia"
   }
  ],
  "ia": [
@@ -940,6 +948,10 @@
   {
    "date": "2026-12-20",
    "title": "L'attention Flash (FlashAttention)"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Les Modèles de Fondation"
   }
  ],
  "ia_news": [
@@ -1854,65 +1866,25 @@
   {
    "date": "2026-12-20",
    "title": "Reconstitution de documents déchiquetés d'Epstein par un modèle d'IA"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Lancement de Gemini Helium par Google"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Présentation de Gemini Decision 2 par DeepMind"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Widgets Claude personnalisés et dictée Quick Write"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Publication du modèle d'agent open source INTELLECT-4"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-11",
-   "title": "Examen du pourvoi en cassation de Marine Le Pen envisagé pour le 4 mars"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Contrat historique d'Alstom de 1,2 milliard d'euros pour Roissy CDG"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Accord de trêve pour les fêtes de fin d'année en Ukraine soutenu par Zelensky"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Attentat à la voiture piégée à Kiev tuant quatre militaires"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Attaque armée contre un centre islamique à Milwaukee"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Cyberattaque contre le ministère du Travail et de la Santé"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Mort de la doyenne de l'humanité Ethel Caterham à 117 ans"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Adjudication de La Grande Vague d'Hokusai pour 2,7 millions d'euros"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Projet européen de taxation du vapotage d'ici 2028"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Recours au 49.3 et mesures surprises sur le logement dans le budget 2027"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Nouvelle halle de recherche d'ingénierie à l'ESTP Cachan"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Analyse boursière et recentrage stratégique de Saint-Gobain"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Explosion meurtrière dans une usine d'explosifs en Serbie"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Démission du Premier ministre belge Bart De Wever"
-  },
   {
    "date": "2026-12-13",
    "title": "Manifestations en Allemagne contre l'arrivée de l'AfD en Saxe-Anhalt"
@@ -2336,6 +2308,62 @@
   {
    "date": "2026-12-20",
    "title": "Violents heurts à Tel-Aviv lors de manifestations contre le gouvernement"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Projet d'attentat terroriste de deux ados déjoué"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "L'équipe de France féminine championne d'Europe de handball"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "La tempête Diane frappe le littoral atlantique"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Emmanuel Macron en visite au Liban auprès de la Finul"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Trois cas de coronavirus MERS détectés en Chine"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Finalisation de l'acquisition de FOSROC par Saint-Gobain"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Alerte européenne sur les jouets connectés à l'ia"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Déchiffrement d'une tablette babylonienne par une ia"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Casse-tête du financement de l'espace public parisien"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Chute de 40 pour cent du chiffre d'affaires des commerçants le 19 décembre"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Décision imminente sur les dates de l'élection présidentielle 2027"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Frappes russes sur Kiev et attaque ukrainienne sur le pont de Kertch"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Inondations dévastatrices dues à Super El Niño en Équateur"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Veolia décroche un contrat de 120 millions d'euros sur la Lys"
   }
  ],
  "initiatives": [
@@ -2350,7 +2378,11 @@
   {
    "date": "2026-12-20",
    "title": "Le micro-chiffrage flash"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Google lance Gemini Helium et Gemini Decision 2"
   }
  ],
- "last": "2026-12-20"
+ "last": "2026-12-21"
 }
