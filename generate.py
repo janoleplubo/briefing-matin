@@ -143,21 +143,29 @@ def pct(x):
 
 def markets():
     lines = []
+    calme = True  # passe à False dès qu'un marché principal bouge vraiment (retour de Jean du 22/12/2026)
     indices = (("CAC 40", "^FCHI", True), ("MSCI World (via l'ETF iShares MSCI World)", "URTH", True),
                ("Euro Stoxx 50", "^STOXX50E", False), ("S&P 500", "^GSPC", False), ("Nasdaq", "^IXIC", False),
                ("Nikkei", "^N225", False))
     for name, sym, toujours in indices:
         try:
             q = quote(sym)
+            if toujours and (q["day"] is None or abs(q["day"]) >= 1):
+                calme = False
             lines.append(f"{'[À CITER]' if toujours else '[SEULEMENT SI ÇA BOUGE FORT]'} {name} : {round(q['last'])} points, "
                          f"{pct(q['day'])} sur la dernière séance, {pct(q['range'])} sur 5 séances.")
         except Exception as e:
             log("bourse", name, e)
     try:
         b = get_json("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=eur&include_24hr_change=true")["bitcoin"]
+        if abs(b.get("eur_24h_change") or 0) >= 3:
+            calme = False
         lines.append(f"[À CITER] Bitcoin : {round(b['eur'] / 1000)} mille euros, {pct(b['eur_24h_change'])} sur 24 heures.")
     except Exception as e:
         log("btc", e)
+        calme = False
+    if lines and calme:
+        lines.insert(0, "[MARCHÉS CALMES]")
     return "\n".join(lines) or "(indisponible)"
 
 
@@ -398,7 +406,7 @@ def fallback_script(data, action):
     txt = (f"Bonjour Jean. Petit souci technique ce matin : l'ia n'a pas pu rédiger ton briefing complet, "
            f"alors voici l'essentiel.\n\n{data.get('meteo', '')}\n\n{data.get('velib', '')}\n\n"
            f"Les titres de l'actualité. {titres('fi', 8)}.\n\nLa bourse. "
-           + str(data.get('marches', '')).replace('[À CITER] ', '').replace('[SEULEMENT SI ÇA BOUGE FORT] ', '')
+           + str(data.get('marches', '')).replace('[À CITER] ', '').replace('[SEULEMENT SI ÇA BOUGE FORT] ', '').replace('[MARCHÉS CALMES]\n', '')
            + f"\n\nCôté ia. {titres('ia_fr', 4)}.\n\nBonne journée !")
     return {"script": txt, "initiative": "", "sujet_titre": "", "ia_titre": "", "ia_actus": [], "actus": []}
 
@@ -664,7 +672,9 @@ def main():
                         "[CE QU'EN DISENT LES PAPES], en nommant le pape. Ton posé et respectueux, sans sermon.\n")
 
     # Initiative : de temps en temps, une petite nouveauté choisie par l'ia, pour avoir le retour de Jean
-    past_init = [t["title"] for t in hist.get("initiatives", [])[-30:]]
+    # Initiatives que Jean a aimées : elles peuvent revenir (retours de Jean)
+    INITIATIVES_AIMEES = ["Le pré-mortem de phasage sur chantier (petit outil d'organisation : imaginer que le phasage a échoué et chercher pourquoi, avant de commencer)"]
+    past_init = [t["title"] for t in hist.get("initiatives", [])[-30:] if "pré-mortem" not in t["title"].lower()]
     INITIATIVE_TXT = ""
     if random.random() < 0.3 or os.environ.get("PREVIEW") == "1":
         INITIATIVE_TXT = ("13. La petite nouveauté du jour (environ 80 à 120 mots) : Jean t'a demandé de prendre des initiatives de "
@@ -672,9 +682,13 @@ def main():
                           "jour, une astuce de chantier, un chiffre fou expliqué, un conseil d'organisation, une question pour faire "
                           "réfléchir, une recommandation de livre ou de podcast...), annonce-la comme « la petite nouveauté du jour » "
                           "et termine en disant que Jean peut dire s'il veut la revoir. Initiatives déjà tentées, à ne pas refaire : "
-                          f"{' | '.join(past_init) or 'aucune'}. Donne son titre court dans le champ \"initiative\".\n")
+                          f"{' | '.join(past_init) or 'aucune'}. Jean a ADORÉ ces initiatives et veut les revoir : {' | '.join(INITIATIVES_AIMEES)}. "
+                          "Les petits outils d'organisation concrets, applicables sur chantier ou au bureau, lui plaisent particulièrement : "
+                          "privilégie ce genre d'idée, et une fois sur deux environ reprends un outil aimé sous un nouvel angle ou dans "
+                          "une nouvelle situation (par exemple le pré-mortem appliqué à une réunion, une livraison, un planning). "
+                          "Donne son titre court dans le champ \"initiative\".\n")
     sujet_txt, sujet_mots = sujet_mode()
-    total_min, total_max = 1900 + sujet_mots - 400, 2150 + sujet_mots - 400
+    total_min, total_max = 2000 + sujet_mots - 400, 2250 + sujet_mots - 400
 
     prompt = f"""Tu écris le texte d'une matinale audio personnelle pour Jean, conducteur de travaux à Paris, curieux d'économie, de bourse, d'entrepreneuriat, de crypto, d'intelligence artificielle, de domotique et de projets techniques.
 Nous sommes le {DATE_LONGUE}. Le texte sera LU À VOIX HAUTE par une voix de synthèse d'animateur radio, juste après une chanson de réveil.
@@ -695,7 +709,7 @@ ORDRE ET DURÉE DES RUBRIQUES :
 1 bis. Vélib (une phrase la plus courte possible) : juste après la météo, par exemple « À Fédération Suffren : 5 verts, 2 bleus. » (écris exactement « Fédération Suffren »). Pas d'heure de relevé, pas de places libres, rien d'autre. Si la donnée est indisponible, n'en parle pas.
 2. Les actus de la veille (environ 260 mots) : les 4 à 6 faits les plus importants.
 3. Saint du jour et anniversaires (environ 60 mots, TRÈS rapide) : le saint, puis 2 ou 3 personnalités vraiment connues du grand public nées ce jour.
-{EVANGILE_TXT}4. La bourse (environ 45 mots, COURT et factuel) : toujours le CAC 40, le MSCI World (dis simplement "le MSCI World", l'indice des actions mondiales) et le Bitcoin. Les autres indices marqués "SEULEMENT SI ÇA BOUGE FORT" ne sont cités que si leur variation sur la séance atteint 2 pour cent ou plus ; sinon, résume la tendance mondiale en quelques mots. Ne cite JAMAIS le S&P 500 par son nom sauf mouvement d'au moins 2 pour cent.
+{EVANGILE_TXT}4. La bourse (environ 45 mots, COURT et factuel), SAUF si [MARCHÉS] commence par [MARCHÉS CALMES] : dans ce cas Jean ne veut PAS de rubrique bourse, ne cite aucun indice ni le Bitcoin et passe directement à Hermès. Sinon : toujours le CAC 40, le MSCI World (dis simplement "le MSCI World", l'indice des actions mondiales) et le Bitcoin. Les autres indices marqués "SEULEMENT SI ÇA BOUGE FORT" ne sont cités que si leur variation sur la séance atteint 2 pour cent ou plus ; sinon, résume la tendance mondiale en quelques mots. Ne cite JAMAIS le S&P 500 par son nom sauf mouvement d'au moins 2 pour cent.
 4 bis. Hermès, CHAQUE JOUR, juste après la bourse : UNE phrase très courte avec uniquement le cours, en reprenant EXACTEMENT le nombre fourni dans [HERMÈS], par exemple « Hermès : 1293 euros. » Rien d'autre : pas de variation, pas de cible, pas d'écart, pas de commentaire.
 4 ter. Les actions qui font l'actu (environ 100 mots) : deux ou trois actions précises (de préférence françaises ou très connues, hors Hermès et Saint-Gobain) qui ont fait parler d'elles en bourse, tirées de [ACTIONS QUI FONT L'ACTU] : le nom, ce qui s'est passé et pourquoi. Pas de conseil.
 5. Saint-Gobain (environ 120 mots), CHAQUE JOUR : le cours et sa variation (arrondis à l'unité), puis les actualités récentes de l'entreprise tirées des titres fournis (contrats, résultats, acquisitions, avis d'analystes, marché de la construction). S'il n'y a rien de neuf par rapport à ce qui a été dit les jours précédents, dis-le en une phrase et rappelle un enjeu de fond du groupe différent de celui d'hier.
@@ -709,7 +723,7 @@ ORDRE ET DURÉE DES RUBRIQUES :
 8. L'IA expliquée (environ 180 mots), CHAQUE JOUR : explique simplement UNE notion d'IA, en variant chaque jour entre une entreprise (son histoire, son modèle), une théorie ou un concept (réseau de neurones, transformeur, apprentissage par renforcement, hallucination, test de Turing...), une définition de vocabulaire (token, prompt, agent, fine-tuning, RAG...) ou un usage concret au travail. Avec une image ou une analogie du quotidien. Notions déjà expliquées, à NE PAS reprendre : {' | '.join(past_ia) or 'aucune'}.
 {EXTRA}9. Économie mondiale et macroéconomie (environ 150 mots) : une ou deux informations, avec le mécanisme expliqué.
 10. Politique française et internationale (environ 200 mots).
-11. L'action du jour : {action} (environ 130 mots) : métier, modèle économique, forces et risques, contexte récent, comportement du cours. Pas de conseil d'achat ou de vente.
+11. L'action du jour : {action} (environ 230 mots, Jean veut qu'on prenne le temps d'en parler) : métier, modèle économique, forces et risques, contexte récent, comportement du cours. Pas de conseil d'achat ou de vente.
 12. Le sujet du jour (environ {sujet_mots} mots), forcément DIFFÉRENT de l'action du jour, de Saint-Gobain et de la notion d'IA : {sujet_txt}
    Sujets déjà traités, à NE PAS reprendre : {' | '.join(past_topics) or 'aucun'}.
 {INITIATIVE_TXT}14. Conclusion d'une phrase, motivante.
