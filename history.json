@@ -492,6 +492,10 @@
   {
    "date": "2026-12-21",
    "title": "Le réseau d'eau non potable de Paris"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "La technique du coffrage glissant en génie civil"
   }
  ],
  "actions": [
@@ -730,6 +734,10 @@
   {
    "date": "2026-12-21",
    "name": "Veolia"
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Air Liquide"
   }
  ],
  "ia": [
@@ -952,6 +960,10 @@
   {
    "date": "2026-12-21",
    "title": "Les Modèles de Fondation"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "L'ancrage (Grounding)"
   }
  ],
  "ia_news": [
@@ -1882,57 +1894,25 @@
   {
    "date": "2026-12-21",
    "title": "Publication du modèle d'agent open source INTELLECT-4"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Lancement de Claude Opus 5.6 et Sonnet 5.6 par Anthropic"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI présente le modèle GPT-Ada et le programme Voyager"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Déploiement de Claude 3D Builds pour la simulation d'objets"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Alerte sur la dérive d'objectifs (goal drift) d'agents autonomes"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-13",
-   "title": "Manifestations en Allemagne contre l'arrivée de l'AfD en Saxe-Anhalt"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Décès de Gérard Filoche et de Jean-Christophe Mitterrand"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Levée du préavis de grève de Noël par les pilotes d'Air France"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Victoire du PSG face au Paris FC lors du derby parisien"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Dispano enrichit son offre bois et outillage chez Saint-Gobain"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Dario Amodei confie consulter son cheval pour ses arbitrages stratégiques"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Accord de libre-échange historique entre le Canada et l'Inde"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Émission d'obligations souveraines Panda en yuans par le Brésil"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Promulgation de la loi sur la réparation résiliente après catastrophe naturelle"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Détail des 4 milliards d'euros d'économies budgétaires pour 2027"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Mort de l'acteur Lee Majors à l'âge de 87 ans"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Vote des Écologistes pour une coalition avec LFI et retrait de Marine Tondelier"
-  },
   {
    "date": "2026-12-14",
    "title": "Meeting de campagne de David Lisnard à Lyon réunissant 15 000 personnes"
@@ -2364,6 +2344,54 @@
   {
    "date": "2026-12-21",
    "title": "Veolia décroche un contrat de 120 millions d'euros sur la Lys"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Prolongation d'une semaine des soldes d'hiver par le gouvernement"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Découverte à Saqqarah des sarcophages de la reine Isis-Néféret et de son fils"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Condamnation à perpétuité de Philip Young au Royaume-Uni"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Recommandation de Catherine Pollard pour l'intérim de la direction de l'ONU"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Reprise anticipée de la ligne Intercités Paris-Toulouse au 24 décembre"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Alerte de la BCE sur la hausse des cyberattaques et conseil de détenir du liquide"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Saint-Gobain cède ses activités Dahl en Finlande et pays baltes à Sonepar"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Elon Musk dote les comptes Trump d'actions SpaceX pour les mineurs"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Partenariat OPPBTP et Bouygues Construction pour l'innovation en prévention"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Adoption par le Congrès américain de restrictions sur l'export de puces"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Orange confie à Suez le recyclage de son réseau historique de cuivre"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Neuf recours déposés au Conseil constitutionnel sur le budget 2027"
   }
  ],
  "initiatives": [
@@ -2382,7 +2410,11 @@
   {
    "date": "2026-12-21",
    "title": "Google lance Gemini Helium et Gemini Decision 2"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Le pré-mortem de phasage sur chantier"
   }
  ],
- "last": "2026-12-21"
+ "last": "2026-12-22"
 }
