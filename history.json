@@ -496,6 +496,10 @@
   {
    "date": "2026-12-22",
    "title": "La technique du coffrage glissant en génie civil"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "La saga Lego : de la faillite à l'empire mondial de la brique"
   }
  ],
  "actions": [
@@ -738,6 +742,10 @@
   {
    "date": "2026-12-22",
    "name": "Air Liquide"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Thales"
   }
  ],
  "ia": [
@@ -964,6 +972,10 @@
   {
    "date": "2026-12-22",
    "title": "L'ancrage (Grounding)"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "L'évaluation ELO et le classement des modèles d'IA"
   }
  ],
  "ia_news": [
@@ -1910,73 +1922,33 @@
   {
    "date": "2026-12-22",
    "title": "Alerte sur la dérive d'objectifs (goal drift) d'agents autonomes"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Sortie des modèles Claude Opus 5.6 et Sonnet 5.6 par Anthropic"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Dévoilement du modèle expérimental GPT-Ada par OpenAI"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Lancement du modèle NemoChonk-Nano-95B par Mistral AI"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Capacités de conception et simulation 3D dans Claude"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Communication directe entre agents autonomes Meta Muse"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Alerte cybersécurité sur les compétences malveillantes de skills.sh"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-14",
-   "title": "Meeting de campagne de David Lisnard à Lyon réunissant 15 000 personnes"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Virage diplomatique du nouveau gouvernement israélien sur Gaza"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Explosion dans une mine de charbon en Inde piégeant 40 mineurs"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Victoire de l'OM face à Lyon et succès de Lou Jeanmonnot en biathlon"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Prêt d'État de 4 millions d'euros pour la reprise de Duralex"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Grève contre la concurrence sur le RER A et le Transilien"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Recours des compagnies aériennes contre l'extension des aéroports parisiens"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Déplacement d'Emmanuel Macron à Saint-Martin avant le G20 de Miami"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Fuite de données clients chez Point.P après une cyberattaque"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Smartphone volé localisé à Kaboul avec appel insolite aux autorités"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Mort du cacique Raoni à l'âge de 94 ans"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Tensions autour de l'hommage national à Ginette Kolinka"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "La BCE dévoile le design des futurs billets en euros"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Pérennisation des titres-restaurant pour les courses en supermarché"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Condamnation de Madjaliwa Safari pour complicité de génocide au Rwanda"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Suppression de 475 postes chez le promoteur Nexity"
-  },
   {
    "date": "2026-12-15",
    "title": "Puma chute de 12 pour cent après un avertissement sur résultats"
@@ -2392,6 +2364,70 @@
   {
    "date": "2026-12-22",
    "title": "Neuf recours déposés au Conseil constitutionnel sur le budget 2027"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "SpaceX réussit un doublé historique en récupérant les deux étages de Starship"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Frappes russes meurtrières à Zaporijjia et Kiev avant la trêve"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Marine Le Pen envisage le retrait de son pourvoi en cassation"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Mise en service de la ligne 18 du Grand Paris Express fixée début 2027"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Refus de stage pour Hamza La Douane à l'Élysée"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Disparition d'un étudiant français à la frontière franco-allemande"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "CAC 40 en hausse à 8222 points et Bitcoin à 44 mille euros"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Hermès s'établit à 1185 euros"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "BOA Concept bondit en bourse grâce à un contrat logistique avec Samsonite"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Saint-Gobain poursuit son recentrage stratégique vers la chimie de la construction"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Donald Trump rachète le siège de la Croix-Rouge pour son musée présidentiel"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Brompton lutte contre la contrefaçon asiatique de ses vélos pliables"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Montant record de 340 milliards d'euros d'emprunt pour la dette française en 2027"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Grève prolongée dans les centres de données d'OVHcloud"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Bercy demande le gel des engagements financiers majeurs jusqu'à la présidentielle"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Présentation financière et stratégique du groupe Thales"
   }
  ],
  "initiatives": [
@@ -2416,5 +2452,5 @@
    "title": "Le pré-mortem de phasage sur chantier"
   }
  ],
- "last": "2026-12-22"
+ "last": "2026-12-23"
 }
