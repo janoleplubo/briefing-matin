@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
- "heure": "02:49",
+ "date": "2026-12-24",
+ "heure": "03:44",
  "modele_texte": "gemini-3.6-flash",
- "mots": 2490,
- "minutes": 14.0,
+ "mots": 2566,
+ "minutes": 13.8,
  "voix": [
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -17,7 +17,7 @@
   "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are"
  ],
  "donnees_manquantes": [],
- "musique": "Dirt_Rhodes.mp3",
- "initiative": "",
+ "musique": "Groove_Grove.mp3",
+ "initiative": "Le pré-mortem de livraison sur chantier",
  "evangile": false
 }

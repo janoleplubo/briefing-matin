@@ -500,6 +500,10 @@
   {
    "date": "2026-12-23",
    "title": "La saga Lego : de la faillite à l'empire mondial de la brique"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "La saga IKEA et la révolution du meuble en kit"
   }
  ],
  "actions": [
@@ -746,6 +750,10 @@
   {
    "date": "2026-12-23",
    "name": "Thales"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Dassault Systèmes"
   }
  ],
  "ia": [
@@ -976,6 +984,10 @@
   {
    "date": "2026-12-23",
    "title": "L'évaluation ELO et le classement des modèles d'IA"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Les modèles de diffusion en intelligence artificielle"
   }
  ],
  "ia_news": [
@@ -1946,65 +1958,29 @@
   {
    "date": "2026-12-23",
    "title": "Alerte cybersécurité sur les compétences malveillantes de skills.sh"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sortie du modèle ouvert GLM-5.4 par Zhipu AI"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Microsoft dévoile l'architecture d'agent Boxbox"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Google Creative Lab lance les compétences audio GemJam"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Décodage acoustique de l'écriture manuscrite sur ChatGPT Astra"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Rapport d'audit METR sur les flottes d'agents d'Anthropic"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-15",
-   "title": "Puma chute de 12 pour cent après un avertissement sur résultats"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Saint-Gobain cède ses activités Optimera en Europe du Nord pour 728 millions d'euros"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Meta crée une pénurie mondiale en rachetant les stocks de scanners industriels"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "La start-up Kompa lève 1,5 million d'euros pour digitaliser la paperasse du BTP"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Accord commercial bilatéral signé entre les États-Unis et l'Inde au G20"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Tensions sur le salaire minimum en Turquie face à 30 pour cent d'inflation"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Validation du volet recettes du budget 2027 à l'Assemblée nationale"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Gabriel Attal confirme le maintien de sa candidature présidentielle sans primaire"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Pyongyang annonce accélérer son programme militaire et nucléaire"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Échange historique de plus de 3000 prisonniers entre l'Ukraine et la Russie"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Clôture du G20 de Miami sans mention de l'Ukraine dans la déclaration"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Extinction définitive du réseau mobile 2G en France"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Vinci menace d'augmenter ses péages face à la hausse fiscale"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "L'Agence spatiale européenne lance des études pour un vol habité autonome"
-  },
   {
    "date": "2026-12-16",
    "title": "L'Ultra-Trail du Mont-Blanc délocalise des courses hors de Chamonix"
@@ -2428,6 +2404,62 @@
   {
    "date": "2026-12-23",
    "title": "Présentation financière et stratégique du groupe Thales"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Trêve de Noël de deux jours entre la Russie et l'Ukraine"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Mort du cinéaste et acteur américain Clint Eastwood"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Avancement des dates de la présidentielle 2027 aux 11 et 25 avril"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Victoire de Paco Rassat au slalom de Madonna di Campiglio"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Saisie de 46 000 flacons de faux parfums au Blanc-Mesnil"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Prolongation de la trêve douanière entre les États-Unis et la Chine"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Interruption des virements interbancaires européens Target 2 pour les fêtes"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Report nécessaire de la course cycliste Paris-Roubaix"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Désignation par intérim de Catherine Pollard à la tête de l'ONU"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Chute en bourse d'Eurazeo après l'annonce d'une baisse de son portefeuille"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hausse du titre Alstom portée par ses perspectives commerciales"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Dégradation de la note de crédit de Nvidia par l'agence S&P"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Saint-Gobain ouvre un showroom Envie de salle de bain à Boulogne-Billancourt"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Superlune exceptionnelle visible dans la nuit du 23 au 24 décembre"
   }
  ],
  "initiatives": [
@@ -2450,7 +2482,11 @@
   {
    "date": "2026-12-22",
    "title": "Le pré-mortem de phasage sur chantier"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Le pré-mortem de livraison sur chantier"
   }
  ],
- "last": "2026-12-23"
+ "last": "2026-12-24"
 }
