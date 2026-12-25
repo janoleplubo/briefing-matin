@@ -504,6 +504,10 @@
   {
    "date": "2026-12-24",
    "title": "La saga IKEA et la révolution du meuble en kit"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "L'épopée des grues à montage rapide Potain"
   }
  ],
  "actions": [
@@ -754,6 +758,10 @@
   {
    "date": "2026-12-24",
    "name": "Dassault Systèmes"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Publicis"
   }
  ],
  "ia": [
@@ -988,6 +996,10 @@
   {
    "date": "2026-12-24",
    "title": "Les modèles de diffusion en intelligence artificielle"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "La Mixture of Depths (MoD)"
   }
  ],
  "ia_news": [
@@ -1978,57 +1990,21 @@
   {
    "date": "2026-12-24",
    "title": "Rapport d'audit METR sur les flottes d'agents d'Anthropic"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Sortie du modèle 3D Hy World 3 par Tencent"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "ChatGPT et Codex génèrent de l'audio stéréo multicouche"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Nvidia veut devenir un créateur direct de modèles d'IA de frontière"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-16",
-   "title": "L'Ultra-Trail du Mont-Blanc délocalise des courses hors de Chamonix"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Stellantis suspend la production d'usines en Amérique du Nord"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Saint-Gobain PAM renforce ses canalisations durables en fonte ductile"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Un automobiliste de l'Oise arrêté avec une voiture recouverte de guirlandes"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Les chemins de fer italiens investissent 200 milliards d'euros"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Renaissance conteste des mesures fiscales rétroactives du budget 2027"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Fin des sanctions de l'article 7 européen contre la Hongrie"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Décision de la Cour de cassation sur les QPC de Marine Le Pen"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Utilisation des 49.3 par Sébastien Lecornu sur le budget 2027"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Appel à la mobilisation contre la vie chère le 19 décembre"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Peine requise contre Vincent Bolloré pour corruption au Togo"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Prévisions de croissance de l'Insee pour début 2027"
-  },
   {
    "date": "2026-12-17",
    "title": "Victoire du PSG en Coupe intercontinentale"
@@ -2460,6 +2436,54 @@
   {
    "date": "2026-12-24",
    "title": "Superlune exceptionnelle visible dans la nuit du 23 au 24 décembre"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Suspension du paiement en ligne des contraventions suite à une cyberattaque"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Accès accéléré au traitement Rasonque contre le cancer du pancréas"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Fermeture définitive du BHV Marais et Parly 2 le 27 décembre"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Sortie spatiale d'urgence de deux astronautes sur l'ISS"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Abivax dépose son dossier commercial aux États-Unis"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Nissan bondit de 13 pour cent à Tokyo et porte le titre Renault"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Saint-Gobain et Point.P développent des murs préfabriqués en terre crue"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "All I Want for Christmas Is You dépasse 103 millions de dollars de royalties"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Validation du DTA Geberit pour les WC 4 litres sur réseaux gravitaires"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "La dette publique française détenue à 60 pour cent par des non-résidents"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Promulgation de la loi pérennisant les titres-restaurant en supermarché"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Donald Trump ne mettra pas son veto aux restrictions sur les puces"
   }
  ],
  "initiatives": [
@@ -2486,7 +2510,11 @@
   {
    "date": "2026-12-24",
    "title": "Le pré-mortem de livraison sur chantier"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Le pré-mortem de livraison sur chantier"
   }
  ],
- "last": "2026-12-24"
+ "last": "2026-12-25"
 }

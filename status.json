@@ -1,9 +1,9 @@
 {
- "date": "2026-12-24",
- "heure": "03:44",
- "modele_texte": "gemini-3.6-flash",
- "mots": 2566,
- "minutes": 13.8,
+ "date": "2026-12-25",
+ "heure": "02:47",
+ "modele_texte": "gemini-3.8-flash",
+ "mots": 2394,
+ "minutes": 12.9,
  "voix": [
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts",
@@ -12,12 +12,9 @@
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts"
  ],
- "erreurs": [
-  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
-  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are"
- ],
+ "erreurs": [],
  "donnees_manquantes": [],
- "musique": "Groove_Grove.mp3",
+ "musique": "Funky_Chunk.mp3",
  "initiative": "Le pré-mortem de livraison sur chantier",
  "evangile": false
 }
