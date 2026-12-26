@@ -508,6 +508,10 @@
   {
    "date": "2026-12-25",
    "title": "L'épopée des grues à montage rapide Potain"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "La saga Airbus"
   }
  ],
  "actions": [
@@ -762,6 +766,10 @@
   {
    "date": "2026-12-25",
    "name": "Publicis"
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Unibail-Rodamco-Westfield"
   }
  ],
  "ia": [
@@ -1000,6 +1008,10 @@
   {
    "date": "2026-12-25",
    "title": "La Mixture of Depths (MoD)"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Le harnais d'agent IA (Agent Harness)"
   }
  ],
  "ia_news": [
@@ -2002,73 +2014,29 @@
   {
    "date": "2026-12-25",
    "title": "Nvidia veut devenir un créateur direct de modèles d'IA de frontière"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Google lance Gemini Helium pour la cybersécurité"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "CMU dévoile l'outil open source FlashCUA"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Claude enregistre les identifiants et mots de passe"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "L'application Things s'intègre avec ChatGPT et Claude"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Publication du benchmark de recherche RSIBench"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-17",
-   "title": "Victoire du PSG en Coupe intercontinentale"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "STMicroelectronics signe un accord majeur avec Amazon"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Renault dépasse Stellantis en valorisation boursière"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Rénovation thermique de l'immeuble Avant-Seine par Saint-Gobain Glass"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Enquête ouverte contre l'influenceuse Johanna Clermont en Ukraine"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Semaine de 5 jours de travail instaurée au Brésil"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "L'Oréal et EssilorLuxottica entrent au capital d'Armani"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Pablo Hernandez de Cos nommé futur président de la BCE"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Adoption de la loi logement à l'Assemblée nationale"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Inéligibilité définitive d'Ary Chalus confirmée en cassation"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Essais annoncés de l'intercepteur antibalistique franco-ukrainien Freyja"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Le Congrès américain annule le veto de Donald Trump sur l'affaire Epstein"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Validation de la légitime défense renforcée par le Conseil constitutionnel"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Révélation sur la revente à prix négatif de Pimkie par la famille Mulliez"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Dégâts majeurs sur 200 km de rails après le déraillement sur Paris-Toulouse"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Inscription de la fin du devoir conjugal dans le Code civil"
-  },
   {
    "date": "2026-12-18",
    "title": "Disparition du journaliste Serge Moati à l'âge de 80 ans"
@@ -2484,6 +2452,70 @@
   {
    "date": "2026-12-25",
    "title": "Donald Trump ne mettra pas son veto aux restrictions sur les puces"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "La Finlande abat un missile de croisière russe dans son espace aérien"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Règlement de comptes à Villejuif : un mort et un blessé"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Tempêtes et perturbations massives des transports de Noël aux États-Unis"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Victoire des Spurs de Wembanyama face aux Knicks pour le match de Noël"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Présentation au juge du suspect de la défenestration de Pantin"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Rebond de Kering pesé par la dépréciation sur Valentino"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Chute de 28 pour cent pour Goodbaby International après l'échec de privatisation"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Envolée de 20 pour cent pour Carlsberg India pour son entrée en Bourse"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Saint-Gobain cède Optimera pour 72 millions d'euros et acquiert en Europe centrale"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Plus de 500 cartes de vœux envoyées pour les 100 ans d'une centenaire à Toulouse"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Deux judokas français sauvent deux skieurs emportés par une avalanche en Savoie"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "L'OPPBTP et Bouygues Construction s'associent pour la prévention par l'innovation"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "La Chine promet une riposte aux nouvelles restrictions américaines sur les puces"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Essoufflement persistant de la consommation des ménages en Chine"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Clip de vœux IA de François Hollande relançant les spéculations pour 2027"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Bercy missionne quatre économistes pour réduire le déficit public"
   }
  ],
  "initiatives": [
@@ -2514,7 +2546,11 @@
   {
    "date": "2026-12-25",
    "title": "Le pré-mortem de livraison sur chantier"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Le pré-mortem de livraison de chantier"
   }
  ],
- "last": "2026-12-25"
+ "last": "2026-12-26"
 }
