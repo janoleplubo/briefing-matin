@@ -512,6 +512,10 @@
   {
    "date": "2026-12-26",
    "title": "La saga Airbus"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "La saga Sony"
   }
  ],
  "actions": [
@@ -770,6 +774,10 @@
   {
    "date": "2026-12-26",
    "name": "Unibail-Rodamco-Westfield"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "Carrefour"
   }
  ],
  "ia": [
@@ -1012,6 +1020,10 @@
   {
    "date": "2026-12-26",
    "title": "Le harnais d'agent IA (Agent Harness)"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Les petits modèles de langage (SLM)"
   }
  ],
  "ia_news": [
@@ -2034,57 +2046,25 @@
   {
    "date": "2026-12-26",
    "title": "Publication du benchmark de recherche RSIBench"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Tencent dévoile Hy World 3"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "InclusionAI publie Ling-3.3-flash"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "ChatGPT génère de l'audio et du son"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Déploiement de Saved Logins sur Claude"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-18",
-   "title": "Disparition du journaliste Serge Moati à l'âge de 80 ans"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Recyclage de pare-brise et rachats stratégiques aux États-Unis par Saint-Gobain"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Départ des derniers pandas du zoo de Beauval vers la Chine"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Arrestation dans les Pyrénées-Orientales d'un fugitif en cavale depuis 14 ans"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Inauguration d'une halle de recherche sur la construction durable à l'ESTP Cachan"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Relèvement du taux directeur de la BCE à 2,75 %"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Interdiction de l'importation de voitures chinoises aux États-Unis"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Création d'une taxe de 5 % sur les réseaux sociaux au Brésil"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Relaxation en appel de François Bayrou dans l'affaire des assistants du MoDem"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Adoption définitive du budget 2027 et 60 milliards d'euros d'économies"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Condamnation de Luigi Mangione à 35 ans de prison pour le meurtre du patron d'assurance santé"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Liquidation judiciaire annoncée du BHV avec 660 licenciements"
-  },
   {
    "date": "2026-12-19",
    "title": "Démission de Valeri Zaloujny de son poste d'ambassadeur d'Ukraine au Royaume-Uni"
@@ -2516,6 +2496,54 @@
   {
    "date": "2026-12-26",
    "title": "Bercy missionne quatre économistes pour réduire le déficit public"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Reprise des frappes russes sur Kiev et Zaporijjia"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Disparition de Joy en Meurthe-et-Moselle"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Manifestations de Nétanyahou à Tel-Aviv"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Ravages majeurs d'El Niño en Amérique du Sud"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Arrestation du rappeur Maes au Maroc"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Cyberattaque d'ampleur sur les sites de Suez"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Pêcheur contrôlé avec 211 coquilles à Granville"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Saint-Gobain Isover déploie la maintenance SKF"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Renault rappelle 1 100 Alpine A390 électriques"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Nouvelles menaces de Pékin sur les puces US"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Vingt-huit interpellations à Paris après manifestations"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Élection présidentielle sous tension en Serbie"
   }
  ],
  "initiatives": [
@@ -2552,5 +2580,5 @@
    "title": "Le pré-mortem de livraison de chantier"
   }
  ],
- "last": "2026-12-26"
+ "last": "2026-12-27"
 }
