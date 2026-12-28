@@ -643,7 +643,8 @@ def main():
         extra += ("8 ter. Le GitHub de la semaine (environ 150 mots) : présente les 3 meilleurs connecteurs ou projets IA de la "
                   "semaine tirés de [GITHUB], à quoi ils servent concrètement et pour qui. Dis les noms simplement, sans le "
                   "nom du compte s'il est imprononçable.\n")
-    # BTP : 1 ou 2 notions nouvelles par jour + révisions espacées (J+7, J+30, J+60, J+365)
+    # BTP : 1 ou 2 notions techniques par jour + révisions éclair (J+4, J+11, J+2 mois, J+4 mois)
+    BTP_RAPPELS = (4, 11, 60, 120)
     btp_hist = hist.get("btp", [])
     btp_vus = sorted({b["terme"] for b in btp_hist})
     btp_revisions = []
@@ -652,18 +653,21 @@ def main():
             ecart = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(b["date"])).days
         except Exception:
             continue
-        if ecart in (7, 30, 60, 365) and b["terme"] not in btp_revisions:
+        if ecart in BTP_RAPPELS and b["terme"] not in btp_revisions:
             btp_revisions.append(b["terme"])
-    extra += ("11 bis. Le BTP du jour (environ 200 mots, plus si révisions), CHAQUE JOUR, juste avant la conclusion : "
-              "explique 1 ou 2 notions du bâtiment et des travaux publics que Jean, ingénieur travaux en réhabilitation, "
-              "gagne à maîtriser (matériaux, techniques, normes, pathologies, métiers, termes de chantier : par exemple "
-              "béton, immeuble de grande hauteur, DTU, carbonatation, reprise en sous-œuvre, ITE, OPC, DOE...). Pour chacune : "
-              "une définition courte et claire, puis 2 ou 3 informations concrètes et utiles (chiffres, règles, pièges de chantier). "
-              f"Notions déjà vues, à NE PAS reprendre comme nouvelles : {', '.join(btp_vus) or 'aucune'}.\n")
+    extra += ("11 bis. Le BTP technique du jour (environ 200 mots), CHAQUE JOUR, juste avant la conclusion : Jean est ingénieur "
+              "travaux en réhabilitation, il connaît bien le second œuvre courant. Explique 1 ou 2 notions TECHNIQUES qu'il maîtrise "
+              "moins, en priorité : gros œuvre et structure (béton armé, ferraillage, armatures, enrobage, recouvrement, cadres et "
+              "étriers, aciers HA, treillis soudés, coffrages, fondations, reprises en sous-œuvre), ventilation et CVC (VMC simple et "
+              "double flux, débits, gaines, extraction, désenfumage), électricité (sections de câbles et comment on les nomme, par exemple "
+              "U1000 R2V, H07V-U, 3G2,5 ; calibres de disjoncteurs, différentiels, NF C 15-100, chutes de tension), et plus "
+              "généralement les sujets techniques pointus du bâtiment. Pour chacune : une définition courte et claire, puis 2 ou 3 "
+              "informations concrètes et chiffrées utiles sur un chantier. Évite les notions générales qu'un conducteur de travaux "
+              f"connaît déjà. Notions déjà vues, à NE PAS reprendre comme nouvelles : {', '.join(btp_vus) or 'aucune'}.\n")
     if btp_revisions:
-        extra += ("   Puis la RÉVISION BTP, annoncée comme telle (« petite révision »), pour ancrer la mémoire : pour chacune de ces "
-                  f"notions déjà vues — {', '.join(btp_revisions)} — redonne la définition en une phrase et une info clé, "
-                  "idéalement en posant d'abord la question à Jean (« tu te souviens de ce qu'est... ? »).\n")
+        extra += ("   Puis une RÉVISION ÉCLAIR, annoncée en trois mots (« petite révision express »), pour ancrer la mémoire : pour "
+                  f"chacune de ces notions déjà vues — {', '.join(btp_revisions)} — UNE SEULE phrase courte qui redonne l'essentiel. "
+                  "Pas de question, pas de développement.\n")
     EXTRA = extra
     GITHUB_DATA = f"[GITHUB - nouveautés de la semaine]\n{data['github']}\n\n" if "github" in data else ""
     g = data["sgo"]
