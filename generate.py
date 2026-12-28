@@ -362,6 +362,7 @@ def write_script(prompt):
     schema = {"type": "OBJECT", "properties": {"script": {"type": "STRING"}, "initiative": {"type": "STRING"},
               "sujet_titre": {"type": "STRING"},
               "ia_titre": {"type": "STRING"},
+              "btp_termes": {"type": "ARRAY", "items": {"type": "STRING"}},
               "ia_actus": {"type": "ARRAY", "items": {"type": "STRING"}},
               "actus": {"type": "ARRAY", "items": {"type": "STRING"}}},
               "required": ["script", "sujet_titre", "ia_titre", "ia_actus", "actus"]}
@@ -642,6 +643,27 @@ def main():
         extra += ("8 ter. Le GitHub de la semaine (environ 150 mots) : présente les 3 meilleurs connecteurs ou projets IA de la "
                   "semaine tirés de [GITHUB], à quoi ils servent concrètement et pour qui. Dis les noms simplement, sans le "
                   "nom du compte s'il est imprononçable.\n")
+    # BTP : 1 ou 2 notions nouvelles par jour + révisions espacées (J+7, J+30, J+60, J+365)
+    btp_hist = hist.get("btp", [])
+    btp_vus = sorted({b["terme"] for b in btp_hist})
+    btp_revisions = []
+    for b in btp_hist:
+        try:
+            ecart = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(b["date"])).days
+        except Exception:
+            continue
+        if ecart in (7, 30, 60, 365) and b["terme"] not in btp_revisions:
+            btp_revisions.append(b["terme"])
+    extra += ("11 bis. Le BTP du jour (environ 200 mots, plus si révisions), CHAQUE JOUR, juste avant la conclusion : "
+              "explique 1 ou 2 notions du bâtiment et des travaux publics que Jean, ingénieur travaux en réhabilitation, "
+              "gagne à maîtriser (matériaux, techniques, normes, pathologies, métiers, termes de chantier : par exemple "
+              "béton, immeuble de grande hauteur, DTU, carbonatation, reprise en sous-œuvre, ITE, OPC, DOE...). Pour chacune : "
+              "une définition courte et claire, puis 2 ou 3 informations concrètes et utiles (chiffres, règles, pièges de chantier). "
+              f"Notions déjà vues, à NE PAS reprendre comme nouvelles : {', '.join(btp_vus) or 'aucune'}.\n")
+    if btp_revisions:
+        extra += ("   Puis la RÉVISION BTP, annoncée comme telle (« petite révision »), pour ancrer la mémoire : pour chacune de ces "
+                  f"notions déjà vues — {', '.join(btp_revisions)} — redonne la définition en une phrase et une info clé, "
+                  "idéalement en posant d'abord la question à Jean (« tu te souviens de ce qu'est... ? »).\n")
     EXTRA = extra
     GITHUB_DATA = f"[GITHUB - nouveautés de la semaine]\n{data['github']}\n\n" if "github" in data else ""
     g = data["sgo"]
@@ -817,7 +839,7 @@ Titres récents :
 [BRIEFING D'HIER (texte déjà entendu par Jean, à ne pas répéter)]
 {veille_txt or '(indisponible)'}
 
-Réponds en JSON avec : "script" (le texte complet à dire), "initiative" (titre court de la petite nouveauté du jour, ou chaîne vide s'il n'y en a pas), "sujet_titre" (titre court du sujet du jour), "ia_titre" (titre court de la notion d'IA expliquée), "ia_actus" (liste de 3 à 5 titres très courts des actus ia citées dans la rubrique 7, par exemple « sortie de DeepSeek V4 »), "actus" (liste de 8 à 16 titres courts mais précis de TOUTES les autres infos factuelles données aujourd'hui : actus, Saint-Gobain, info rigolote, économie, politique, innovation bâtiment ; par exemple « Saint-Gobain rachète un fabricant canadien de plaques de plâtre »)."""
+Réponds en JSON avec : "btp_termes" (liste des 1 ou 2 NOUVELLES notions BTP expliquées aujourd'hui, nom court, sans les révisions), "script" (le texte complet à dire), "initiative" (titre court de la petite nouveauté du jour, ou chaîne vide s'il n'y en a pas), "sujet_titre" (titre court du sujet du jour), "ia_titre" (titre court de la notion d'IA expliquée), "ia_actus" (liste de 3 à 5 titres très courts des actus ia citées dans la rubrique 7, par exemple « sortie de DeepSeek V4 »), "actus" (liste de 8 à 16 titres courts mais précis de TOUTES les autres infos factuelles données aujourd'hui : actus, Saint-Gobain, info rigolote, économie, politique, innovation bâtiment ; par exemple « Saint-Gobain rachète un fabricant canadien de plaques de plâtre »)."""
 
     try:
         out, model = write_script(prompt)
@@ -852,6 +874,7 @@ Réponds en JSON avec : "script" (le texte complet à dire), "initiative" (titre
     hist.setdefault("ia_news", []).extend({"date": TODAY, "title": str(t)} for t in (out.get("ia_actus") or [])[:6])
     hist["actus"] = [a for a in hist.get("actus", []) if a.get("date") != TODAY]
     hist["actus"].extend({"date": TODAY, "title": str(t)} for t in (out.get("actus") or [])[:20])
+    hist.setdefault("btp", []).extend({"date": TODAY, "terme": str(t).strip()} for t in (out.get("btp_termes") or [])[:2] if str(t).strip())
     hist["last"] = TODAY
     for k in ("vocab", "topics", "actions", "ia", "ia_news", "initiatives"):
         hist[k] = hist[k][-400:]
