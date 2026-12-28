@@ -516,6 +516,10 @@
   {
    "date": "2026-12-27",
    "title": "La saga Sony"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "La saga Rolex et le modèle de la montre-outil"
   }
  ],
  "actions": [
@@ -778,6 +782,10 @@
   {
    "date": "2026-12-27",
    "name": "Carrefour"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Edenred"
   }
  ],
  "ia": [
@@ -1024,6 +1032,10 @@
   {
    "date": "2026-12-27",
    "title": "Les petits modèles de langage (SLM)"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "L'apprentissage fédéré (Federated Learning)"
   }
  ],
  "ia_news": [
@@ -2062,57 +2074,29 @@
   {
    "date": "2026-12-27",
    "title": "Déploiement de Saved Logins sur Claude"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Tests préliminaires du modèle Sol par OpenAI"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "DeepMind bride les capacités de cryptanalyse de Gemini"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Raisonnement interne latent du Model 7 d'Anthropic"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Vulnérabilité de Poisonless Poisoning documentée par Berkeley"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Sortie du modèle musical HappyShrimp 2.0 par Alibaba"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-19",
-   "title": "Démission de Valeri Zaloujny de son poste d'ambassadeur d'Ukraine au Royaume-Uni"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Accord salarial chez TotalEnergies avec hausse de 2400 euros et prime exceptionnelle"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Qualification des Bleues en finale de l'Euro de handball après victoire contre la Norvège"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Rebond boursier de Nexans et plongeon de 34 pour cent de Nanobiotix"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Lancement de la technologie Terlian par Point P pour valoriser les déblais de terrassement"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Pari d'initié d'un militaire américain sur Polymarket lors de la capture de Maduro"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Polémique de l'Élysée sur le faux stage du jeune Hamza La Douane"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Relèvement du taux directeur par la Banque du Japon et impact sur le carry trade"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Chute de 42 pour cent du trafic maritime dans le détroit d'Ormuz après 200 attaques"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Mobilisation contre la vie chère du 19 décembre en berne avec 662 interpellations"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Trois navires marchands attaqués par des drones russes en mer Noire"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Piratage d'Arkéa : préjudice réévalué à 220 millions d'euros et 9 mises en examen"
-  },
   {
    "date": "2026-12-20",
    "title": "La tempête Diane frappe le littoral atlantique avec des rafales à 100 km/h"
@@ -2544,6 +2528,54 @@
   {
    "date": "2026-12-27",
    "title": "Élection présidentielle sous tension en Serbie"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Drame mortel sur un manège forain à La Grande-Motte"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Bousculade meurtrière au concert de Tiakola à Yaoundé"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Cyberattaque et intrusion dans les systèmes de Mistral AI"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "L'Ukraine teste son missile FP-7 sur une usine russe"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "L'enquête confirme un missile russe Kh-101 abattu en Finlande"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Victoire du candidat étudiant Radomir Saicic en Serbie"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Saint-Gobain cède sa filiale Dahl en Scandinavie à Sonepar"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Les gardes du corps de Poutine trahis par l'application Strava"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Fermeture définitive du grand magasin BHV rue de Rivoli"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Reprise autorisée des travaux de dessalement à Mayotte"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Entrée en vigueur des restrictions de puces américaines"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Chute de Nvidia et record boursier pour Anthropic"
   }
  ],
  "initiatives": [
@@ -2580,5 +2612,5 @@
    "title": "Le pré-mortem de livraison de chantier"
   }
  ],
- "last": "2026-12-27"
+ "last": "2026-12-28"
 }
