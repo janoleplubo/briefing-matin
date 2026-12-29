@@ -520,6 +520,10 @@
   {
    "date": "2026-12-28",
    "title": "La saga Rolex et le modèle de la montre-outil"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "L'invention du procédé Float de verre plat par Alastair Pilkington"
   }
  ],
  "actions": [
@@ -786,6 +790,10 @@
   {
    "date": "2026-12-28",
    "name": "Edenred"
+  },
+  {
+   "date": "2026-12-29",
+   "name": "Hermès"
   }
  ],
  "ia": [
@@ -1036,6 +1044,10 @@
   {
    "date": "2026-12-28",
    "title": "L'apprentissage fédéré (Federated Learning)"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Les réseaux antagonistes génératifs (GAN)"
   }
  ],
  "ia_news": [
@@ -2094,65 +2106,29 @@
   {
    "date": "2026-12-28",
    "title": "Sortie du modèle musical HappyShrimp 2.0 par Alibaba"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Higgsfield lance Meta Muse Video 2 avec audio natif"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Tencent publie le modèle multimodal Hy4.1-flash"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "OpenAI déploie Codex Cloud pour prototyper sur iPhone"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Anthropic épinglé pour le traceur Umber Finch dans Claude"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Le benchmark Senior SWE-bench met à nu les faiblesses des agents"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-20",
-   "title": "La tempête Diane frappe le littoral atlantique avec des rafales à 100 km/h"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Décès du dessinateur belge François Walthéry, créateur de Natacha"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Deezer enregistre son premier bénéfice net historique et bondit en bourse"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "L'action Stellantis sous pression face aux baisses de marges"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Saint-Gobain : Fabre & Lebeau accélère dans l'usinage bois sur mesure"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Saint-Gobain sécurise ses approvisionnements de papier aux États-Unis"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Ruée annuelle sur les calendriers porte-bonheur des banques en Corée du Sud"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Signature de l'accord définitif de rachat de SFR par Bouygues, Free et Orange"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "L'Allemagne acquiert 50 % de KNDS à parité avec l'État français"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Examen à l'Assemblée nationale en février du projet de loi casseurs-payeurs"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Cuba met en garde les États-Unis contre toute menace militaire"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Violents heurts à Tel-Aviv lors de manifestations contre le gouvernement"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Projet d'attentat terroriste de deux ados déjoué"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "L'équipe de France féminine championne d'Europe de handball"
-  },
   {
    "date": "2026-12-21",
    "title": "La tempête Diane frappe le littoral atlantique"
@@ -2576,6 +2552,62 @@
   {
    "date": "2026-12-28",
    "title": "Chute de Nvidia et record boursier pour Anthropic"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Frappes militaires américaines sur le port de La Havane à Cuba"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Poutine reconnaît l'intrusion d'un missile en Finlande et s'excuse"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Bercy coupe le cadastre après une cyberattaque et un vol de données"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Les étudiants devront choisir entre APL et foyer fiscal en 2027"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Découverte d'un corps très probablement celui de Joy Valentin"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Plesio réduit sa dette d'un milliard et prépare sa sortie de cote"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Saint-Gobain poursuit son virage vers la chimie et l'isolation"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "À Rome, obligation de rincer l'urine de chien sous peine d'amende"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Moreau Lathus et Ciclone développent le béton de chanvre porteur"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "L'Union européenne stoppe ses importations de GNL russe au 1er janvier"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "L'Allemand Estun s'installe chez Bosch : bond des imports de machines chinoises"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Le Conseil d'État valide le renforcement des pouvoirs préfectoraux"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Le président de l'Eure condamné pour avoir nommé trop de femmes dirigeantes"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Combats armés frontaliers entre paramilitaires soudanais et Éthiopie"
   }
  ],
  "initiatives": [
@@ -2612,5 +2644,15 @@
    "title": "Le pré-mortem de livraison de chantier"
   }
  ],
- "last": "2026-12-28"
+ "last": "2026-12-29",
+ "btp": [
+  {
+   "date": "2026-12-29",
+   "terme": "L'enrobage des armatures"
+  },
+  {
+   "date": "2026-12-29",
+   "terme": "La longueur de recouvrement"
+  }
+ ]
 }
