@@ -524,6 +524,10 @@
   {
    "date": "2026-12-29",
    "title": "L'invention du procédé Float de verre plat par Alastair Pilkington"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "La saga Decathlon et la révolution de la distribution sportive intégrée"
   }
  ],
  "actions": [
@@ -794,6 +798,10 @@
   {
    "date": "2026-12-29",
    "name": "Hermès"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Airbus"
   }
  ],
  "ia": [
@@ -1048,6 +1056,10 @@
   {
    "date": "2026-12-29",
    "title": "Les réseaux antagonistes génératifs (GAN)"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "La tokenisation Byte-Pair Encoding (BPE)"
   }
  ],
  "ia_news": [
@@ -2126,61 +2138,25 @@
   {
    "date": "2026-12-29",
    "title": "Le benchmark Senior SWE-bench met à nu les faiblesses des agents"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Vol du code source des modèles Gemini 4 chez Google"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Ant Group publie le modèle vocal duplex LLaDA3.0-Live"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Meta lance Stem Fission pour isoler les voix en local"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Microsoft prouve la supériorité des équipes d'agents sans hiérarchie"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-21",
-   "title": "La tempête Diane frappe le littoral atlantique"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Emmanuel Macron en visite au Liban auprès de la Finul"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Trois cas de coronavirus MERS détectés en Chine"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Finalisation de l'acquisition de FOSROC par Saint-Gobain"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Alerte européenne sur les jouets connectés à l'ia"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Déchiffrement d'une tablette babylonienne par une ia"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Casse-tête du financement de l'espace public parisien"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Chute de 40 pour cent du chiffre d'affaires des commerçants le 19 décembre"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Décision imminente sur les dates de l'élection présidentielle 2027"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Frappes russes sur Kiev et attaque ukrainienne sur le pont de Kertch"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Inondations dévastatrices dues à Super El Niño en Équateur"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Veolia décroche un contrat de 120 millions d'euros sur la Lys"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Prolongation d'une semaine des soldes d'hiver par le gouvernement"
-  },
   {
    "date": "2026-12-22",
    "title": "Découverte à Saqqarah des sarcophages de la reine Isis-Néféret et de son fils"
@@ -2608,6 +2584,58 @@
   {
    "date": "2026-12-29",
    "title": "Combats armés frontaliers entre paramilitaires soudanais et Éthiopie"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Échange massif de 1 400 prisonniers confirmé entre Kiev et Moscou"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Zelensky alerte sur un risque de frappe de 70 missiles avant le cessez-le-feu"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Assassinat de la figure corse Joseph Menconi à Cannes"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Mises en examen après le drame mortel du manège de La Grande-Motte"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Piratage du cadastre : 35 millions d'identifiants physiques concernés"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "TGV Paris-Toulon bloqué une nuit entière avec 8 heures de retard"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Deezer enregistre son premier bénéfice net historique"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Saint-Gobain acquiert le spécialiste américain d'infrastructures D.S. Brown"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Sam Altman fait construire un bunker autonome dans sa villa californienne"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Effondrement du marché automobile intérieur en Chine et surcapacités"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Tensions agricoles : le Brésil menace l'Union européenne de représailles douanières"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Sébastien Lecornu veut imposer une loi logement avant la fin de l'hiver"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Nétanyahou refuse de quitter la résidence officielle pour travaux"
   }
  ],
  "initiatives": [
@@ -2644,7 +2672,7 @@
    "title": "Le pré-mortem de livraison de chantier"
   }
  ],
- "last": "2026-12-29",
+ "last": "2026-12-30",
  "btp": [
   {
    "date": "2026-12-29",
@@ -2653,6 +2681,10 @@
   {
    "date": "2026-12-29",
    "terme": "La longueur de recouvrement"
+  },
+  {
+   "date": "2026-12-30",
+   "terme": "Le ferraillage transversal et les étriers"
   }
  ]
 }
