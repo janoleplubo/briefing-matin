@@ -528,6 +528,10 @@
   {
    "date": "2026-12-30",
    "title": "La saga Decathlon et la révolution de la distribution sportive intégrée"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "La saga Nintendo"
   }
  ],
  "actions": [
@@ -802,6 +806,10 @@
   {
    "date": "2026-12-30",
    "name": "Airbus"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Danone"
   }
  ],
  "ia": [
@@ -1060,6 +1068,10 @@
   {
    "date": "2026-12-30",
    "title": "La tokenisation Byte-Pair Encoding (BPE)"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Le Fine-Tuning Supervisé (SFT)"
   }
  ],
  "ia_news": [
@@ -2154,61 +2166,33 @@
   {
    "date": "2026-12-30",
    "title": "Microsoft prouve la supériorité des équipes d'agents sans hiérarchie"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "ByteDance lance le modèle 4D SeedWorld"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Alibaba dévoile Qwen-Image-3.5"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Lancement de la plateforme KI API"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "SpaceX a utilisé Claude pour entraîner Grok"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Anthropic conserve les données Claude Opus 5.6 pendant 30 jours"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Recherche sur la réécriture des poids par les agents"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-22",
-   "title": "Découverte à Saqqarah des sarcophages de la reine Isis-Néféret et de son fils"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Condamnation à perpétuité de Philip Young au Royaume-Uni"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Recommandation de Catherine Pollard pour l'intérim de la direction de l'ONU"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Reprise anticipée de la ligne Intercités Paris-Toulouse au 24 décembre"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Alerte de la BCE sur la hausse des cyberattaques et conseil de détenir du liquide"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Saint-Gobain cède ses activités Dahl en Finlande et pays baltes à Sonepar"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Elon Musk dote les comptes Trump d'actions SpaceX pour les mineurs"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Partenariat OPPBTP et Bouygues Construction pour l'innovation en prévention"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Adoption par le Congrès américain de restrictions sur l'export de puces"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Orange confie à Suez le recyclage de son réseau historique de cuivre"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Neuf recours déposés au Conseil constitutionnel sur le budget 2027"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "SpaceX réussit un doublé historique en récupérant les deux étages de Starship"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Frappes russes meurtrières à Zaporijjia et Kiev avant la trêve"
-  },
   {
    "date": "2026-12-23",
    "title": "Marine Le Pen envisage le retrait de son pourvoi en cassation"
@@ -2636,6 +2620,58 @@
   {
    "date": "2026-12-30",
    "title": "Nétanyahou refuse de quitter la résidence officielle pour travaux"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Conseil constitutionnel : budget 2027 validé et taxe lapin censurée"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Démission de la ministre Sabrina Roubache"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Cyberattaque par défaçage sur l'Assemblée nationale"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Arrivée de la tempête Eric sur la France"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Remise en liberté par erreur d'un narcotrafiquant à Paris"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Entrée en vigueur de la trêve du Nouvel An en Ukraine"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Chute boursière de Kering après les propos du DG"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Saint-Gobain stable à 73 euros et rachat de D.S. Brown"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Vente de la Maison nuage rose bonbon à Londres"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Teddy Riner chute dans le classement des personnalités préférées"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "L'Égypte atteint 11 GW d'énergies renouvelables"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Vague de chaleur extrême en Argentine"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Danone menacé de déréférencement par Intermarché"
   }
  ],
  "initiatives": [
@@ -2670,9 +2706,13 @@
   {
    "date": "2026-12-26",
    "title": "Le pré-mortem de livraison de chantier"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Le pré-mortem de réunion de phasage"
   }
  ],
- "last": "2026-12-30",
+ "last": "2026-12-31",
  "btp": [
   {
    "date": "2026-12-29",
@@ -2685,6 +2725,14 @@
   {
    "date": "2026-12-30",
    "terme": "Le ferraillage transversal et les étriers"
+  },
+  {
+   "date": "2026-12-31",
+   "terme": "Les aciers Haute Adhérence (HA)"
+  },
+  {
+   "date": "2026-12-31",
+   "terme": "Le câble électrique U1000 R2V"
   }
  ]
 }

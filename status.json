@@ -1,27 +1,20 @@
 {
- "date": "2026-12-30",
- "heure": "02:56",
- "modele_texte": "gemini-flash-latest",
- "mots": 2989,
- "minutes": 16.5,
+ "date": "2026-12-31",
+ "heure": "02:52",
+ "modele_texte": "gemini-3.6-flash",
+ "mots": 2884,
+ "minutes": 15.3,
  "voix": [
-  "gemini-3.8-flash-tts",
-  "gemini-3.8-flash-tts",
-  "gemini-3.8-flash-tts",
-  "gemini-3.8-flash-tts",
-  "gemini-3.8-flash-tts",
-  "gemini-3.8-flash-tts",
   "gemini-3.8-flash-tts"
  ],
  "erreurs": [
-  "gemini-3.8-flash: gemini-3.8-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
-  "gemini-3.6-flash: gemini-3.6-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
-  "gemini-3.6-flash: gemini-3.6-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
-  "gemini-3.5-flash: gemini-3.5-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are",
-  "gemini-3.5-flash: gemini-3.5-flash HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are"
+  "gemini-3.8-flash: The read operation timed out",
+  "gemini-3.8-flash: The read operation timed out"
  ],
- "donnees_manquantes": [],
- "musique": "Electro_Cabello.mp3",
- "initiative": "",
- "evangile": true
+ "donnees_manquantes": [
+  "ia_outils"
+ ],
+ "musique": "Funkorama.mp3",
+ "initiative": "Le pré-mortem de réunion de phasage",
+ "evangile": false
 }
