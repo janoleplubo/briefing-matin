@@ -532,6 +532,10 @@
   {
    "date": "2026-12-31",
    "title": "La saga Nintendo"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "L'emballage barrière cent pour cent papier de Tetra Pak"
   }
  ],
  "actions": [
@@ -810,6 +814,10 @@
   {
    "date": "2026-12-31",
    "name": "Danone"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Renault"
   }
  ],
  "ia": [
@@ -1072,6 +1080,10 @@
   {
    "date": "2026-12-31",
    "title": "Le Fine-Tuning Supervisé (SFT)"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Le principe du Human-in-the-Loop"
   }
  ],
  "ia_news": [
@@ -2190,57 +2202,29 @@
   {
    "date": "2026-12-31",
    "title": "Recherche sur la réécriture des poids par les agents"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Déploiement de Grok 5 beta par SpaceXSI"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Sortie de Qwen-Audio-4 par Alibaba"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Lancement des modèles légers Ling-3.3-flash et DeepSeek V4.1 Flash"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Création d'applications iPhone intégrée dans ChatGPT mobile"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Publication du projet unkernel sur Hacker News"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-23",
-   "title": "Marine Le Pen envisage le retrait de son pourvoi en cassation"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Mise en service de la ligne 18 du Grand Paris Express fixée début 2027"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Refus de stage pour Hamza La Douane à l'Élysée"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Disparition d'un étudiant français à la frontière franco-allemande"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "CAC 40 en hausse à 8222 points et Bitcoin à 44 mille euros"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Hermès s'établit à 1185 euros"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "BOA Concept bondit en bourse grâce à un contrat logistique avec Samsonite"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Saint-Gobain poursuit son recentrage stratégique vers la chimie de la construction"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Donald Trump rachète le siège de la Croix-Rouge pour son musée présidentiel"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Brompton lutte contre la contrefaçon asiatique de ses vélos pliables"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Montant record de 340 milliards d'euros d'emprunt pour la dette française en 2027"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Grève prolongée dans les centres de données d'OVHcloud"
-  },
   {
    "date": "2026-12-23",
    "title": "Bercy demande le gel des engagements financiers majeurs jusqu'à la présidentielle"
@@ -2672,6 +2656,54 @@
   {
    "date": "2026-12-31",
    "title": "Danone menacé de déréférencement par Intermarché"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Derniers vœux du Nouvel An d'Emmanuel Macron à l'Élysée"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Soixante-trois départements en vigilance orange pour la tempête Eric"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Fermeture de tous les sites du ministère de l'Intérieur après une cyberattaque"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Consignes de bienveillance fiscale sur la taxation rétroactive des indemnités de licenciement"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Tensions diplomatiques et menaces de frappes américaines à Cuba"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Violation de la trêve du Nouvel An à Kharkiv en Ukraine"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Vente de la filiale Dahl de Saint-Gobain pour 728 millions d'euros"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Lancement du concours d'architecture 2027 Saint-Gobain sur Madrid Nuevo Norte"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Le général de Gaulle devient une icône pop avec six millions d'entrées au cinéma"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Restauration du bathyscaphe FNRS-III à Toulon"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Application de la nouvelle réglementation REP sur les déchets du bâtiment"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Loi américaine interdisant l'importation de véhicules chinois pendant quinze ans"
   }
  ],
  "initiatives": [
@@ -2710,9 +2742,13 @@
   {
    "date": "2026-12-31",
    "title": "Le pré-mortem de réunion de phasage"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Le pré-mortem de réunion de chantier"
   }
  ],
- "last": "2026-12-31",
+ "last": "2027-01-01",
  "btp": [
   {
    "date": "2026-12-29",
@@ -2733,6 +2769,14 @@
   {
    "date": "2026-12-31",
    "terme": "Le câble électrique U1000 R2V"
+  },
+  {
+   "date": "2027-01-01",
+   "terme": "La reprise en sous-œuvre par passes alternées"
+  },
+  {
+   "date": "2027-01-01",
+   "terme": "Le calcul des débits de désenfumage mécanique"
   }
  ]
 }
