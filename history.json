@@ -536,6 +536,10 @@
   {
    "date": "2027-01-01",
    "title": "L'emballage barrière cent pour cent papier de Tetra Pak"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "La saga L'Oréal : de la teinture artisanale au géant mondial de la beauté"
   }
  ],
  "actions": [
@@ -818,6 +822,10 @@
   {
    "date": "2027-01-01",
    "name": "Renault"
+  },
+  {
+   "date": "2027-01-02",
+   "name": "TotalEnergies"
   }
  ],
  "ia": [
@@ -1084,6 +1092,10 @@
   {
    "date": "2027-01-01",
    "title": "Le principe du Human-in-the-Loop"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Le VLM ou Modèle Vision-Langage"
   }
  ],
  "ia_news": [
@@ -2222,73 +2234,25 @@
   {
    "date": "2027-01-01",
    "title": "Publication du projet unkernel sur Hacker News"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Publication de River-1-Base par River AI"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Lancement de Grok 5 en bêta par SpaceXSI"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Création d'applications iPhone sur ChatGPT mobile"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Alertes confidentialité sur ChatGPT Desktop et Claude"
   }
  ],
  "actus": [
-  {
-   "date": "2026-12-23",
-   "title": "Bercy demande le gel des engagements financiers majeurs jusqu'à la présidentielle"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Présentation financière et stratégique du groupe Thales"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Trêve de Noël de deux jours entre la Russie et l'Ukraine"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Mort du cinéaste et acteur américain Clint Eastwood"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Avancement des dates de la présidentielle 2027 aux 11 et 25 avril"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Victoire de Paco Rassat au slalom de Madonna di Campiglio"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Saisie de 46 000 flacons de faux parfums au Blanc-Mesnil"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Prolongation de la trêve douanière entre les États-Unis et la Chine"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Interruption des virements interbancaires européens Target 2 pour les fêtes"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Report nécessaire de la course cycliste Paris-Roubaix"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Désignation par intérim de Catherine Pollard à la tête de l'ONU"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Chute en bourse d'Eurazeo après l'annonce d'une baisse de son portefeuille"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Hausse du titre Alstom portée par ses perspectives commerciales"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Dégradation de la note de crédit de Nvidia par l'agence S&P"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Saint-Gobain ouvre un showroom Envie de salle de bain à Boulogne-Billancourt"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Superlune exceptionnelle visible dans la nuit du 23 au 24 décembre"
-  },
   {
    "date": "2026-12-25",
    "title": "Suspension du paiement en ligne des contraventions suite à une cyberattaque"
@@ -2704,6 +2668,70 @@
   {
    "date": "2027-01-01",
    "title": "Loi américaine interdisant l'importation de véhicules chinois pendant quinze ans"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Dégâts et victimes de la tempête Eric en France"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Hommage aux victimes de l'incendie de Crans-Montana"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Bilan sécuritaire de la nuit de la Saint-Sylvestre"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Interdiction des réseaux sociaux aux moins de 15 ans en Grèce"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Logements saccagés à Jouy-en-Josas lors du réveillon"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Mort de Louie Pérez, cofondateur du groupe Los Lobos"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Capteurs prédictifs SKF déployés chez Saint-Gobain Isover"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Projets publics absurdes dans la ville de Kisvarda"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Maison en briques Lego de James May"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Entrée en vigueur de l'embargo européen sur le GNL russe"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Interdiction des exportations de lithium brut au Zimbabwe"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Frappes militaires américaines et israéliennes en Iran"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Interdiction de rassemblement autour des lycées à Paris"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Cyberattaque contre le site de l'Assemblée nationale"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Nvidia signe sa pire année boursière depuis quatre ans"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "La Lazio bondit en Bourse tandis que la Juventus chute"
   }
  ],
  "initiatives": [
@@ -2748,7 +2776,7 @@
    "title": "Le pré-mortem de réunion de chantier"
   }
  ],
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "btp": [
   {
    "date": "2026-12-29",
@@ -2777,6 +2805,14 @@
   {
    "date": "2027-01-01",
    "terme": "Le calcul des débits de désenfumage mécanique"
+  },
+  {
+   "date": "2027-01-02",
+   "terme": "Le ferraillage des voiles en béton armé"
+  },
+  {
+   "date": "2027-01-02",
+   "terme": "Les disjoncteurs différentiels selon la NF C 15-100"
   }
  ]
 }
